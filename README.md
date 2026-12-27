@@ -12,7 +12,8 @@ Under ordinary EH alone, either infinitely many twin primes exist, or the two-si
 - 324/324 modules; 46145 declarations replayed in an empty trust-zero kernel; graph verified; only standard axioms. No explicit numerical EH threshold is claimed for the twin-prime disjunction. Not external peer review.
 
 ## Earlier gap-six and one-sided archives
-\r\n# 普通 EH 下的差六素数与哥德巴赫全局二选一
+
+### 普通 EH 下的差六素数与哥德巴赫全局二选一
 
 本版本公开存档，仅用于研究时间戳与独立复核。用普通 Elliott–Halberstam 假设证明题目的全局二选一，并给出更强的中央三列结论。除全层级版外，本包证明了一个预先定义的固定有理层级 t < 1 已经足够。t 由非负表的无解条件确定，目前没有数值上界优于 1 的显式计算。每个入口可单独使用对数素数版或 von Mangoldt 版 EH。这里没有声称证明 EH、任何单一分支或 θ = 0.999999 的充分性。
 
