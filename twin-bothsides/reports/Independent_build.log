@@ -1,0 +1,1203 @@
+BUILD 1 324 EHReflect.Contract
+
+BUILD 6 324 EHReflect.Statement
+'EHReflect.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.disjunction_of_no_bad_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 9 {'built': 2, 'copied': 7}
+BUILD 10 324 EHReflect.DivisorBounds
+'EHReflect.phi_mul_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.harmonicMoment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.divisor_moment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 13 324 EHReflect.Factors
+'EHReflect.sieve_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.sieve_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.sieve_half_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.bad_sieve_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 16 324 EHReflect.OneContract
+
+BUILD 17 324 EHReflect.SwitchArithmetic
+'EHReflect.switchWindow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.switch_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.switch_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 20 {'built': 6, 'copied': 14}
+BUILD 25 324 EHReflect.ShortKernel
+'EHReflect.Short.raw_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 28 324 EHReflect.WeightedEH
+'EHReflect.maxErr_trivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.weighted_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.EHAt.divisor_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 28 {'built': 8, 'copied': 20}
+BUILD 29 324 EHReflect.Bonferroni
+'EHReflect.Short.bonferroni' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 31 324 EHReflect.HarmInverse
+'EHReflect.Short.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 33 324 EHReflect.PrimeLog
+'EHReflect.Short.prime_log_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Short.prime_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 34 324 EHReflect.ResidueArray
+'EHReflect.EHAt.uniform_arrays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.EHAt.chebyshev' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 36 324 EHReflect.SubsetSquare
+'EHReflect.Short.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Short.subset_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 36 {'built': 13, 'copied': 23}
+BUILD 37 324 EHReflect.Fibre
+'EHReflect.Arithmetic.Fibre.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.subset_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 39 324 EHReflect.KernelNorm
+'EHReflect.Short.raw_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Short.harm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 40 324 EHReflect.LayerBound
+'EHReflect.Short.incl_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Short.layer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 42 {'built': 16, 'copied': 26}
+BUILD 43 324 EHReflect.Codes
+'EHReflect.Arithmetic.words_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Fibre.of_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 46 324 EHReflect.Valuation
+'EHReflect.Short.logWt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 46 {'built': 18, 'copied': 28}
+WAVE 47 {'built': 18, 'copied': 29}
+WAVE 50 {'built': 18, 'copied': 32}
+WAVE 55 {'built': 18, 'copied': 37}
+BUILD 61 324 EHReflect.SmoothEnd
+'EHReflect.Short.Ends.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.SmoothCost.slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 61 {'built': 19, 'copied': 42}
+BUILD 66 324 EHReflect.LogGap
+'EHReflect.Short.mesh_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 67 324 EHReflect.MassLimit
+'EHReflect.Short.mass_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Short.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 69 {'built': 21, 'copied': 48}
+BUILD 75 324 EHReflect.Quadrature
+'EHReflect.Short.rem_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Short.rem_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 77 {'built': 22, 'copied': 55}
+BUILD 82 324 EHReflect.Single
+'EHReflect.Short.raw_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Short.raw_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 82 {'built': 23, 'copied': 59}
+BUILD 86 324 EHReflect.PrimeSets
+'EHReflect.Short.Window.mass_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Short.D_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 86 {'built': 24, 'copied': 62}
+BUILD 87 324 EHReflect.Calibrate
+'EHReflect.Short.Window.single_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Short.Window.marked_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 91 324 EHReflect.KernelSquare
+'EHReflect.Short.square_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Short.square_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 92 324 EHReflect.PreScale
+'EHReflect.Short.pre_saves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Short.budget_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Short.window_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 93 324 EHReflect.SubsetMass
+'EHReflect.Short.euler_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 94 {'built': 28, 'copied': 66}
+BUILD 97 324 EHReflect.Rapid
+'EHReflect.Short.Rapid.preInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Short.Rapid.to_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 98 324 EHReflect.RoughMass
+'EHReflect.Short.rough_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 99 {'built': 30, 'copied': 69}
+BUILD 103 324 EHReflect.SquareLimit
+'EHReflect.Short.Window.square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 103 {'built': 31, 'copied': 72}
+BUILD 104 324 EHReflect.Normalized
+'EHReflect.Short.common_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Short.single_approximant' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 107 {'built': 32, 'copied': 75}
+WAVE 110 {'built': 32, 'copied': 78}
+WAVE 114 {'built': 32, 'copied': 82}
+WAVE 117 {'built': 32, 'copied': 85}
+WAVE 120 {'built': 32, 'copied': 88}
+WAVE 123 {'built': 32, 'copied': 91}
+WAVE 124 {'built': 32, 'copied': 92}
+BUILD 125 324 EHReflect.PathScales
+'EHReflect.Path.short_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Path.sqrt_ratio_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 126 {'built': 33, 'copied': 93}
+WAVE 127 {'built': 33, 'copied': 94}
+WAVE 128 {'built': 33, 'copied': 95}
+BUILD 129 324 EHReflect.PathEnd
+'EHReflect.Path.normalized_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Path.switched_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 129 {'built': 34, 'copied': 95}
+BUILD 130 324 EHReflect.Completion
+'EHReflect.Moments.Completion.budget_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 130 {'built': 35, 'copied': 95}
+BUILD 131 324 EHReflect.SwitchDensity
+'EHReflect.Moments.exact_switch_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 131 {'built': 36, 'copied': 95}
+BUILD 132 324 EHReflect.Parity
+'EHReflect.Path.forward_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Path.switch_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Path.switched_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 132 {'built': 37, 'copied': 95}
+BUILD 133 324 EHReflect.ProductMom
+'EHReflect.Moments.product_detects' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 133 {'built': 38, 'copied': 95}
+BUILD 134 324 EHReflect.ForwardZero
+'EHReflect.Path.forward_third_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Path.even_product_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 134 {'built': 39, 'copied': 95}
+BUILD 135 324 EHReflect.MarkedRows
+'EHReflect.Limit.marked_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 135 {'built': 40, 'copied': 95}
+BUILD 136 324 EHReflect.Unweight
+'EHReflect.Limit.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Limit.inverse_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 136 {'built': 41, 'copied': 95}
+BUILD 137 324 EHReflect.LocalCover
+'EHReflect.Limit.layer_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Limit.aux_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 137 {'built': 42, 'copied': 95}
+BUILD 138 324 EHReflect.ColumnBound
+'EHReflect.Limit.ColumnBound.openRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 138 {'built': 43, 'copied': 95}
+BUILD 139 324 EHReflect.DensityCompare
+'EHReflect.Limit.density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Limit.signed_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 139 {'built': 44, 'copied': 95}
+BUILD 140 324 EHReflect.MomentAE
+'EHReflect.Limit.abs_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Limit.cubic_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 141 324 EHReflect.RNBound
+'EHReflect.Limit.rn_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Limit.Limited.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 141 {'built': 46, 'copied': 95}
+BUILD 142 324 EHReflect.SymmetricRep
+'EHReflect.Limit.canonical_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Limit.canonical_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 142 {'built': 47, 'copied': 95}
+BUILD 143 324 EHReflect.Realize
+'EHReflect.Limit.Realizes.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Limit.Limited.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 143 {'built': 48, 'copied': 95}
+BUILD 144 324 EHReflect.AllDensity
+'EHReflect.Limit.family_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 144 {'built': 49, 'copied': 95}
+BUILD 145 324 EHReflect.CapRows
+'EHReflect.Limit.column_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Limit.column_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 145 {'built': 50, 'copied': 95}
+BUILD 146 324 EHReflect.OrderedColumn
+'EHReflect.Limit.column_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Limit.Family.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 146 {'built': 51, 'copied': 95}
+BUILD 147 324 EHReflect.MergeLaw
+'EHReflect.Limit.fuse_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Limit.anchor_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 147 {'built': 52, 'copied': 95}
+BUILD 148 324 EHReflect.HeadMap
+'EHReflect.Limit.Family.head' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 148 {'built': 53, 'copied': 95}
+BUILD 149 324 EHReflect.DualLift
+'EHReflect.Limit.Family.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Limit.Family.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Limit.Family.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 149 {'built': 54, 'copied': 95}
+BUILD 150 324 EHReflect.PowerRows
+'EHReflect.Limit.Family.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Limit.Family.cubical' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 150 {'built': 55, 'copied': 95}
+BUILD 151 324 EHReflect.FixedRows
+'EHReflect.Limit.Family.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Limit.fixed_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 151 {'built': 56, 'copied': 95}
+BUILD 152 324 EHReflect.ThirdTail
+'EHReflect.Limit.ThirdTail.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 153 324 EHReflect.WindowBoundary
+'EHReflect.Limit.pair_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Limit.step_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 153 {'built': 58, 'copied': 95}
+BUILD 154 324 EHReflect.EdgeLimit
+'EHReflect.Limit.Realizes.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 154 {'built': 59, 'copied': 95}
+BUILD 155 324 EHReflect.WinLimit
+'EHReflect.Limit.Realizes.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 155 {'built': 60, 'copied': 95}
+BUILD 156 324 EHReflect.SwitchRows
+'EHReflect.Limit.Family.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Limit.Family.noFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 156 {'built': 61, 'copied': 95}
+BUILD 157 324 EHReflect.ForwardRows
+'EHReflect.Limit.Forward.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 157 {'built': 62, 'copied': 95}
+BUILD 158 324 EHReflect.SwitchedRows
+'EHReflect.Limit.Direction.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Limit.Direction.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 158 {'built': 63, 'copied': 95}
+BUILD 159 324 EHReflect.RowEnd
+'EHReflect.Limit.rows_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 159 {'built': 64, 'copied': 95}
+BUILD 160 324 EHReflect.PrimeOrders
+'EHReflect.Arithmetic.orders_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.digits_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.order_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 161 324 EHReflect.ResolutionLimit
+'EHReflect.Resolution.diagonal_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 161 {'built': 66, 'copied': 95}
+BUILD 162 324 EHReflect.Board
+'EHReflect.Arithmetic.Board.B_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Board.Y_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 163 324 EHReflect.PrimeMove
+'EHReflect.Arithmetic.put_pull' depends on axioms: [propext, Quot.sound]
+'EHReflect.Arithmetic.pull_put' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 164 324 EHReflect.SplitOrders
+'EHReflect.Arithmetic.sum_chunks' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 164 {'built': 69, 'copied': 95}
+BUILD 165 324 EHReflect.BoardRows
+'EHReflect.Arithmetic.Board.exact_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Board.absent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Board.noPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 166 324 EHReflect.ResolutionTests
+'EHReflect.Resolution.gap_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 166 {'built': 71, 'copied': 95}
+BUILD 167 324 EHReflect.LabelAction
+'EHReflect.Arithmetic.Board.ordered_front' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Board.ordered_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 168 324 EHReflect.ResolutionMerge
+'EHReflect.Resolution.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 168 {'built': 73, 'copied': 95}
+BUILD 169 324 EHReflect.BoardScale
+'EHReflect.Arithmetic.Board.switch_basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Board.front_basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 170 324 EHReflect.ResolutionCutoff
+'EHReflect.Resolution.cutoff_refutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 170 {'built': 75, 'copied': 95}
+BUILD 171 324 EHReflect.BoardEnd
+'EHReflect.Arithmetic.Board.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 171 {'built': 76, 'copied': 95}
+BUILD 172 324 EHReflect.OrderMean
+'EHReflect.Arithmetic.Board.table_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Board.front_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 172 {'built': 77, 'copied': 95}
+BUILD 173 324 EHReflect.TwoOrders
+'EHReflect.Arithmetic.mean_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 173 {'built': 78, 'copied': 95}
+BUILD 174 324 EHReflect.ModeEval
+'EHReflect.Arithmetic.Board.switch_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.flatten' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 175 324 EHReflect.Prefix
+'EHReflect.Arithmetic.ranked_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 175 {'built': 80, 'copied': 95}
+BUILD 176 324 EHReflect.OpenCounts
+'EHReflect.Arithmetic.Mode.count_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.count_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.count_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.count_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 177 324 EHReflect.Residual
+'EHReflect.Arithmetic.ranked_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.ranked_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.ranked_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 178 324 EHReflect.Roots
+'EHReflect.Arithmetic.Mode.roots_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.excluded_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 178 {'built': 83, 'copied': 95}
+BUILD 179 324 EHReflect.OpenPowers
+'EHReflect.Arithmetic.Mode.count_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.count_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.count_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 180 324 EHReflect.SmallProduct
+'EHReflect.Arithmetic.small_inv_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.small_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.tail_rapid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 181 324 EHReflect.Transport
+'EHReflect.Arithmetic.Mode.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.Y_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.Z_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 181 {'built': 86, 'copied': 95}
+BUILD 182 324 EHReflect.PrimeRange
+'EHReflect.Arithmetic.Mode.Location.on_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.Location.of_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.Location.end_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.Location.volume_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 183 324 EHReflect.ReducedCRT
+'EHReflect.Arithmetic.Mode.Clean.reduced_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 183 {'built': 88, 'copied': 95}
+BUILD 184 324 EHReflect.Eligible
+'EHReflect.Arithmetic.Mode.clean_of_eligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.clean_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 184 {'built': 89, 'copied': 95}
+BUILD 185 324 EHReflect.Hits
+'EHReflect.Arithmetic.Mode.pass_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.hit_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 185 {'built': 90, 'copied': 95}
+BUILD 186 324 EHReflect.BlockDivisors
+'EHReflect.Arithmetic.Mode.event_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Short.val_totient' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 186 {'built': 91, 'copied': 95}
+BUILD 187 324 EHReflect.Extension
+'EHReflect.Arithmetic.Mode.extension_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.risk_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.extended_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 187 {'built': 92, 'copied': 95}
+BUILD 188 324 EHReflect.APInterval
+'EHReflect.Arithmetic.Mode.Clean.AP' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 188 {'built': 93, 'copied': 95}
+BUILD 189 324 EHReflect.SmallLayer
+'EHReflect.Arithmetic.Mode.Sift.one_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 189 {'built': 94, 'copied': 95}
+BUILD 190 324 EHReflect.SmallBundle
+'EHReflect.Arithmetic.Mode.Sift.binary_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.Sift.remainder_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 190 {'built': 95, 'copied': 95}
+BUILD 191 324 EHReflect.CleanError
+'EHReflect.Arithmetic.Mode.Sift.screened_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 191 {'built': 96, 'copied': 95}
+BUILD 192 324 EHReflect.WeightedFee
+'EHReflect.Arithmetic.Mode.fibre_fee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Fibre.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 192 {'built': 97, 'copied': 95}
+BUILD 193 324 EHReflect.BlockFee
+'EHReflect.Arithmetic.Mode.Sift.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 194 324 EHReflect.EndBudget
+'EHReflect.Arithmetic.endBudget_rapid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 194 {'built': 99, 'copied': 95}
+BUILD 195 324 EHReflect.LargeDen
+'EHReflect.Short.Window.large_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 196 324 EHReflect.MarkedRange
+EHReflect/MarkedRange.lean:65:40: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d ≥ 6
+  b ≥ 1
+where
+ b := ↑m
+ d := ↑X / 6
+'EHReflect.Arithmetic.Mode.Allowed.location' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.Allowed.multiplier_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.Location.log_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FAIL EHReflect.MarkedRange
+WAVE 9 {'resumed': 2, 'copied': 7}
+WAVE 20 {'resumed': 6, 'copied': 14}
+WAVE 28 {'resumed': 8, 'copied': 20}
+WAVE 36 {'resumed': 13, 'copied': 23}
+WAVE 42 {'resumed': 16, 'copied': 26}
+WAVE 46 {'resumed': 18, 'copied': 28}
+WAVE 47 {'resumed': 18, 'copied': 29}
+WAVE 50 {'resumed': 18, 'copied': 32}
+WAVE 55 {'resumed': 18, 'copied': 37}
+WAVE 61 {'resumed': 19, 'copied': 42}
+WAVE 69 {'resumed': 21, 'copied': 48}
+WAVE 77 {'resumed': 22, 'copied': 55}
+WAVE 82 {'resumed': 23, 'copied': 59}
+WAVE 86 {'resumed': 24, 'copied': 62}
+WAVE 94 {'resumed': 28, 'copied': 66}
+WAVE 99 {'resumed': 30, 'copied': 69}
+WAVE 103 {'resumed': 31, 'copied': 72}
+WAVE 107 {'resumed': 32, 'copied': 75}
+WAVE 110 {'resumed': 32, 'copied': 78}
+WAVE 114 {'resumed': 32, 'copied': 82}
+WAVE 117 {'resumed': 32, 'copied': 85}
+WAVE 120 {'resumed': 32, 'copied': 88}
+WAVE 123 {'resumed': 32, 'copied': 91}
+WAVE 124 {'resumed': 32, 'copied': 92}
+WAVE 126 {'resumed': 33, 'copied': 93}
+WAVE 127 {'resumed': 33, 'copied': 94}
+WAVE 128 {'resumed': 33, 'copied': 95}
+WAVE 129 {'resumed': 34, 'copied': 95}
+WAVE 130 {'resumed': 35, 'copied': 95}
+WAVE 131 {'resumed': 36, 'copied': 95}
+WAVE 132 {'resumed': 37, 'copied': 95}
+WAVE 133 {'resumed': 38, 'copied': 95}
+WAVE 134 {'resumed': 39, 'copied': 95}
+WAVE 135 {'resumed': 40, 'copied': 95}
+WAVE 136 {'resumed': 41, 'copied': 95}
+WAVE 137 {'resumed': 42, 'copied': 95}
+WAVE 138 {'resumed': 43, 'copied': 95}
+WAVE 139 {'resumed': 44, 'copied': 95}
+WAVE 141 {'resumed': 46, 'copied': 95}
+WAVE 142 {'resumed': 47, 'copied': 95}
+WAVE 143 {'resumed': 48, 'copied': 95}
+WAVE 144 {'resumed': 49, 'copied': 95}
+WAVE 145 {'resumed': 50, 'copied': 95}
+WAVE 146 {'resumed': 51, 'copied': 95}
+WAVE 147 {'resumed': 52, 'copied': 95}
+WAVE 148 {'resumed': 53, 'copied': 95}
+WAVE 149 {'resumed': 54, 'copied': 95}
+WAVE 150 {'resumed': 55, 'copied': 95}
+WAVE 151 {'resumed': 56, 'copied': 95}
+WAVE 153 {'resumed': 58, 'copied': 95}
+WAVE 154 {'resumed': 59, 'copied': 95}
+WAVE 155 {'resumed': 60, 'copied': 95}
+WAVE 156 {'resumed': 61, 'copied': 95}
+WAVE 157 {'resumed': 62, 'copied': 95}
+WAVE 158 {'resumed': 63, 'copied': 95}
+WAVE 159 {'resumed': 64, 'copied': 95}
+WAVE 161 {'resumed': 66, 'copied': 95}
+WAVE 164 {'resumed': 69, 'copied': 95}
+WAVE 166 {'resumed': 71, 'copied': 95}
+WAVE 168 {'resumed': 73, 'copied': 95}
+WAVE 170 {'resumed': 75, 'copied': 95}
+WAVE 171 {'resumed': 76, 'copied': 95}
+WAVE 172 {'resumed': 77, 'copied': 95}
+WAVE 173 {'resumed': 78, 'copied': 95}
+WAVE 175 {'resumed': 80, 'copied': 95}
+WAVE 178 {'resumed': 83, 'copied': 95}
+WAVE 181 {'resumed': 86, 'copied': 95}
+BUILD 182 324 EHReflect.PrimeRange
+'EHReflect.Arithmetic.Mode.Location.on_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.Location.of_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.Location.end_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.Location.volume_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 183 {'resumed': 87, 'copied': 95, 'built': 1}
+WAVE 184 {'resumed': 88, 'copied': 95, 'built': 1}
+WAVE 185 {'resumed': 89, 'copied': 95, 'built': 1}
+WAVE 186 {'resumed': 90, 'copied': 95, 'built': 1}
+WAVE 187 {'resumed': 91, 'copied': 95, 'built': 1}
+BUILD 188 324 EHReflect.APInterval
+'EHReflect.Arithmetic.Mode.Clean.AP' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 188 {'resumed': 91, 'copied': 95, 'built': 2}
+BUILD 189 324 EHReflect.SmallLayer
+'EHReflect.Arithmetic.Mode.Sift.one_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 189 {'resumed': 91, 'copied': 95, 'built': 3}
+BUILD 190 324 EHReflect.SmallBundle
+'EHReflect.Arithmetic.Mode.Sift.binary_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.Sift.remainder_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 190 {'resumed': 91, 'copied': 95, 'built': 4}
+BUILD 191 324 EHReflect.CleanError
+'EHReflect.Arithmetic.Mode.Sift.screened_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 191 {'resumed': 91, 'copied': 95, 'built': 5}
+BUILD 192 324 EHReflect.WeightedFee
+'EHReflect.Arithmetic.Mode.fibre_fee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Fibre.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 192 {'resumed': 91, 'copied': 95, 'built': 6}
+BUILD 193 324 EHReflect.BlockFee
+'EHReflect.Arithmetic.Mode.Sift.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 194 324 EHReflect.EndBudget
+'EHReflect.Arithmetic.endBudget_rapid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 194 {'resumed': 91, 'copied': 95, 'built': 8}
+BUILD 195 324 EHReflect.LargeDen
+'EHReflect.Short.Window.large_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 196 324 EHReflect.MarkedRange
+'EHReflect.Arithmetic.Mode.Allowed.location' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.Allowed.multiplier_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.Location.log_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 196 {'resumed': 91, 'copied': 95, 'built': 10}
+BUILD 197 324 EHReflect.Band
+'EHReflect.Arithmetic.Mode.Allowed.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.Band.block_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.bandCost_rapid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 198 324 EHReflect.LogLevel
+'EHReflect.Arithmetic.log_moduli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.layer_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 198 {'resumed': 91, 'copied': 95, 'built': 12}
+BUILD 199 324 EHReflect.OneLevel
+'EHReflect.Resolution.supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 200 324 EHReflect.Room
+'EHReflect.Arithmetic.Mode.Room.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.Room.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.ordinary_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 200 {'resumed': 91, 'copied': 95, 'built': 14}
+BUILD 201 324 EHReflect.FlatVolume
+'EHReflect.Arithmetic.Mode.Band.flatten_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 201 {'resumed': 91, 'copied': 95, 'built': 15}
+BUILD 202 324 EHReflect.FlatModel
+'EHReflect.Arithmetic.Mode.ordinary_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.Room.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 202 {'resumed': 91, 'copied': 95, 'built': 16}
+BUILD 203 324 EHReflect.Packs
+'EHReflect.Arithmetic.Pack.Valid.times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Pack.Valid.fibre' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 203 {'resumed': 91, 'copied': 95, 'built': 17}
+BUILD 204 324 EHReflect.Collision
+'EHReflect.Arithmetic.Pack.Bound.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 205 324 EHReflect.SlotMass
+'EHReflect.Arithmetic.Pack.double_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Pack.double_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 205 {'resumed': 91, 'copied': 95, 'built': 19}
+BUILD 206 324 EHReflect.JoinPack
+'EHReflect.Arithmetic.Pack.Bound.times' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 207 324 EHReflect.PrimeAbel
+'EHReflect.Arithmetic.abel_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.abel_dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 207 {'resumed': 91, 'copied': 95, 'built': 21}
+BUILD 208 324 EHReflect.ExceptionalPrimes
+'EHReflect.Arithmetic.Mode.Band.exceptional_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 209 324 EHReflect.Mertens
+'EHReflect.Arithmetic.mertens_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 210 324 EHReflect.OnePrime
+'EHReflect.Arithmetic.Pack.point_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Pack.point_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 211 324 EHReflect.PackMap
+'EHReflect.Arithmetic.Pack.Send.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Pack.Send.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 212 324 EHReflect.Slots
+'EHReflect.Arithmetic.Pack.slots_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Pack.slots_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 212 {'resumed': 91, 'copied': 95, 'built': 26}
+BUILD 213 324 EHReflect.PackClean
+'EHReflect.Arithmetic.Pack.Bound.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 214 324 EHReflect.Threshold
+'EHReflect.Arithmetic.threshold_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 215 324 EHReflect.WordPack
+'EHReflect.Arithmetic.Pack.forward_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 215 {'resumed': 91, 'copied': 95, 'built': 29}
+BUILD 216 324 EHReflect.Dispatch
+'EHReflect.Arithmetic.Pack.Bound.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 217 324 EHReflect.PrimeCdf
+'EHReflect.Arithmetic.cum_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 217 {'resumed': 91, 'copied': 95, 'built': 31}
+BUILD 218 324 EHReflect.Opened
+'EHReflect.Arithmetic.Opened.assigned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Opened.expansion_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 219 324 EHReflect.PrimeBand
+'EHReflect.Arithmetic.PrimeBand.mass_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 219 {'resumed': 91, 'copied': 95, 'built': 33}
+BUILD 220 324 EHReflect.BandOsc
+'EHReflect.Arithmetic.PrimeBand.approx_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 221 324 EHReflect.Lane
+'EHReflect.Arithmetic.Lane.actual_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Lane.kernel_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 221 {'resumed': 91, 'copied': 95, 'built': 35}
+BUILD 222 324 EHReflect.OpenTest
+'EHReflect.Arithmetic.Test.forecast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Test.opened_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 223 324 EHReflect.PrimeQuad
+'EHReflect.Arithmetic.PrimeBand.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.PrimeBand.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 223 {'resumed': 91, 'copied': 95, 'built': 37}
+BUILD 224 324 EHReflect.OpenEstimate
+'EHReflect.Arithmetic.Test.opened_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 225 324 EHReflect.PrimeProbes
+'EHReflect.Arithmetic.probe_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.probe_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 225 {'resumed': 91, 'copied': 95, 'built': 39}
+BUILD 226 324 EHReflect.PrimeWords
+'EHReflect.Arithmetic.prefix_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 227 324 EHReflect.ProbeLimit
+'EHReflect.Arithmetic.probe_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 227 {'resumed': 91, 'copied': 95, 'built': 41}
+BUILD 228 324 EHReflect.ResidualSets
+'EHReflect.Arithmetic.Opened.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 229 324 EHReflect.TopProbe
+'EHReflect.Arithmetic.top_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 229 {'resumed': 91, 'copied': 95, 'built': 43}
+BUILD 230 324 EHReflect.LaneControl
+'EHReflect.Arithmetic.Lane.linear_ctrl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Lane.square_ctrl' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 231 324 EHReflect.Routed
+'EHReflect.Arithmetic.Opened.active_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 231 {'resumed': 91, 'copied': 95, 'built': 45}
+BUILD 232 324 EHReflect.Chosen
+'EHReflect.Arithmetic.Test.chosen_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 233 324 EHReflect.LaneWidth
+'EHReflect.Arithmetic.Opened.width_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 233 {'resumed': 91, 'copied': 95, 'built': 47}
+BUILD 234 324 EHReflect.MatchTest
+'EHReflect.Arithmetic.Test.index_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 234 {'resumed': 91, 'copied': 95, 'built': 48}
+BUILD 235 324 EHReflect.Whole
+'EHReflect.Arithmetic.Whole.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.board_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 235 {'resumed': 91, 'copied': 95, 'built': 49}
+BUILD 236 324 EHReflect.CentralSum
+'EHReflect.Arithmetic.Mode.Location.primeSum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 237 324 EHReflect.WholeRoute
+'EHReflect.Arithmetic.Whole.routed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 237 {'resumed': 91, 'copied': 95, 'built': 51}
+BUILD 238 324 EHReflect.MassPrice
+'EHReflect.Arithmetic.Mode.mass_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.Allowed.mark_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 239 324 EHReflect.TaintCost
+'EHReflect.Arithmetic.dirty_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 239 {'resumed': 91, 'copied': 95, 'built': 53}
+BUILD 240 324 EHReflect.Inflow
+'EHReflect.Arithmetic.Test.ShortTest.inflow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Test.outgoing_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 241 324 EHReflect.TripleMoment
+'EHReflect.Arithmetic.peak_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.rejected_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 241 {'resumed': 91, 'copied': 95, 'built': 55}
+BUILD 242 324 EHReflect.BoardCost
+'EHReflect.Arithmetic.Stage.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Stage.scale_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 243 324 EHReflect.MeanMark
+'EHReflect.Arithmetic.Test.ShortTest.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 244 324 EHReflect.Rejected
+'EHReflect.Arithmetic.reject_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.rejectRapid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 245 324 EHReflect.TagCount
+'EHReflect.Arithmetic.Test.ShortTest.index_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 245 {'resumed': 91, 'copied': 95, 'built': 59}
+BUILD 246 324 EHReflect.DropRows
+'EHReflect.Arithmetic.Test.ShortTest.discard' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 247 324 EHReflect.RatioLimit
+'EHReflect.Arithmetic.Mode.Allowed.ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 247 {'resumed': 91, 'copied': 95, 'built': 61}
+BUILD 248 324 EHReflect.ActualEstimate
+'EHReflect.Arithmetic.Test.actual_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 248 {'resumed': 91, 'copied': 95, 'built': 62}
+BUILD 249 324 EHReflect.ActualLimit
+'EHReflect.Arithmetic.Test.observe_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 250 324 EHReflect.LocalTest
+'EHReflect.Arithmetic.Test.Local.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 250 {'resumed': 91, 'copied': 95, 'built': 64}
+BUILD 251 324 EHReflect.ObserveUpper
+'EHReflect.Arithmetic.Test.observe_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 252 324 EHReflect.PlainTest
+'EHReflect.Arithmetic.Test.pair_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Test.pair_observed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Test.value_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 252 {'resumed': 91, 'copied': 95, 'built': 66}
+BUILD 253 324 EHReflect.MixedMain
+'EHReflect.Arithmetic.mixed_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 254 324 EHReflect.RowsMono
+'EHReflect.Arithmetic.Mode.Allowed.count_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 254 {'resumed': 91, 'copied': 95, 'built': 68}
+BUILD 255 324 EHReflect.PrefixRoom
+'EHReflect.Arithmetic.RealColumn.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 255 {'resumed': 91, 'copied': 95, 'built': 69}
+BUILD 256 324 EHReflect.HeadMajor
+'EHReflect.Arithmetic.head_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.prefix_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 256 {'resumed': 91, 'copied': 95, 'built': 70}
+BUILD 257 324 EHReflect.Charges
+'EHReflect.Arithmetic.Mode.Allowed.charge_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Test.plain_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 258 324 EHReflect.ShieldBound
+'EHReflect.Arithmetic.shield_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 258 {'resumed': 91, 'copied': 95, 'built': 72}
+BUILD 259 324 EHReflect.HeadEstimate
+'EHReflect.Arithmetic.head_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.head_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 260 324 EHReflect.ProbeUpper
+'EHReflect.Arithmetic.top_plus_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 260 {'resumed': 91, 'copied': 95, 'built': 74}
+BUILD 261 324 EHReflect.HeadValue
+'EHReflect.Arithmetic.head_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 261 {'resumed': 91, 'copied': 95, 'built': 75}
+BUILD 262 324 EHReflect.HeadLimit
+'EHReflect.Arithmetic.head_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 262 {'resumed': 91, 'copied': 95, 'built': 76}
+BUILD 263 324 EHReflect.CapSplit
+'EHReflect.Arithmetic.pieces_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.piece_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 263 {'resumed': 91, 'copied': 95, 'built': 77}
+BUILD 264 324 EHReflect.PieceSum
+'EHReflect.Arithmetic.piece_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.piece_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 264 {'resumed': 91, 'copied': 95, 'built': 78}
+BUILD 265 324 EHReflect.RankUpper
+'EHReflect.Arithmetic.rank_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 265 {'resumed': 91, 'copied': 95, 'built': 79}
+BUILD 266 324 EHReflect.Batches
+'EHReflect.Arithmetic.Batch.simple_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 267 324 EHReflect.PulseMass
+'EHReflect.Arithmetic.point_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 268 324 EHReflect.ShortProfile
+'EHReflect.Arithmetic.scaled_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.approx_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 269 324 EHReflect.TallThird
+'EHReflect.Arithmetic.tall_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.tall_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 269 {'resumed': 91, 'copied': 95, 'built': 83}
+BUILD 270 324 EHReflect.BatchPair
+'EHReflect.Arithmetic.Batch.Ready.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Batch.paired_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 271 324 EHReflect.Boost
+'EHReflect.Arithmetic.boost_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 272 324 EHReflect.DivisorStep
+'EHReflect.Arithmetic.scaled_remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 273 324 EHReflect.PowerProfile
+'EHReflect.Arithmetic.reverse_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.short_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 273 {'resumed': 91, 'copied': 95, 'built': 87}
+BUILD 274 324 EHReflect.BoostRead
+'EHReflect.Arithmetic.boost_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 275 324 EHReflect.PowerDerivative
+'EHReflect.Arithmetic.slope_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 275 {'resumed': 91, 'copied': 95, 'built': 89}
+BUILD 276 324 EHReflect.BatchEstimate
+'EHReflect.Arithmetic.Batch.Ready.income_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 277 324 EHReflect.SlideVariation
+'EHReflect.Arithmetic.slide_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 277 {'resumed': 91, 'copied': 95, 'built': 91}
+BUILD 278 324 EHReflect.FloorWidth
+'EHReflect.Arithmetic.bandFloor_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.bandFloor_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 279 324 EHReflect.ThirdDom
+'EHReflect.Arithmetic.third_dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 279 {'resumed': 91, 'copied': 95, 'built': 93}
+BUILD 280 324 EHReflect.BandCover
+'EHReflect.Arithmetic.BandRoom.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.InScale.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 281 324 EHReflect.GeometricRows
+'EHReflect.Arithmetic.fringe_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 282 324 EHReflect.ThirdActual
+'EHReflect.Arithmetic.third_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 282 {'resumed': 91, 'copied': 95, 'built': 96}
+BUILD 283 324 EHReflect.BandPoint
+'EHReflect.Arithmetic.pairedBand_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 283 {'resumed': 91, 'copied': 95, 'built': 97}
+BUILD 284 324 EHReflect.FiniteCharges
+'EHReflect.Arithmetic.point_fringe' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 285 324 EHReflect.MixedBandCost
+'EHReflect.Arithmetic.PairRoom.income' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 285 {'resumed': 91, 'copied': 95, 'built': 99}
+BUILD 286 324 EHReflect.MixedBandTotal
+'EHReflect.Arithmetic.PairRoom.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 287 324 EHReflect.SingleBands
+'EHReflect.Arithmetic.AbsRoom.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.AbsRoom.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.AbsRoom.boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 287 {'resumed': 91, 'copied': 95, 'built': 101}
+BUILD 288 324 EHReflect.MixedActual
+'EHReflect.Arithmetic.mixed_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 289 324 EHReflect.SingleTotal
+'EHReflect.Arithmetic.AbsRoom.absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 289 {'resumed': 91, 'copied': 95, 'built': 103}
+BUILD 290 324 EHReflect.ChargeIntegral
+'EHReflect.Arithmetic.Mode.charge_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 291 324 EHReflect.PowerEnd
+'EHReflect.Arithmetic.conclusion_from_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 292 324 EHReflect.PowerShift
+'EHReflect.Arithmetic.shifted_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 292 {'resumed': 91, 'copied': 95, 'built': 106}
+BUILD 293 324 EHReflect.MovedAbsolute
+'EHReflect.Arithmetic.AbsRoom.moving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.Allowed.charge_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 293 {'resumed': 91, 'copied': 95, 'built': 107}
+BUILD 294 324 EHReflect.PowerDomain
+'EHReflect.Arithmetic.PowerDomain.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 294 {'resumed': 91, 'copied': 95, 'built': 108}
+BUILD 295 324 EHReflect.PowerComparison
+'EHReflect.Arithmetic.comparison_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.comparison_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 296 324 EHReflect.PowerSigned
+'EHReflect.Arithmetic.PowerDomain.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.PowerDomain.core_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 296 {'resumed': 91, 'copied': 95, 'built': 110}
+BUILD 297 324 EHReflect.PowerLimit
+'EHReflect.Arithmetic.PowerDomain.signed_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 297 {'resumed': 91, 'copied': 95, 'built': 111}
+BUILD 298 324 EHReflect.PowerMoment
+'EHReflect.Arithmetic.compare_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 298 {'resumed': 91, 'copied': 95, 'built': 112}
+BUILD 299 324 EHReflect.MomentClamp
+'EHReflect.Arithmetic.PowerDomain.clamp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Clamped.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 300 324 EHReflect.MomentGap
+'EHReflect.Arithmetic.PowerDomain.completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 300 {'resumed': 91, 'copied': 95, 'built': 114}
+BUILD 301 324 EHReflect.MomentMargin
+'EHReflect.Arithmetic.PowerDomain.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 301 {'resumed': 91, 'copied': 95, 'built': 115}
+BUILD 302 324 EHReflect.RealPowers
+'EHReflect.Arithmetic.real_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 302 {'resumed': 91, 'copied': 95, 'built': 116}
+BUILD 303 324 EHReflect.Conclusion
+'EHReflect.reflection_from_EH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.prime_disjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 303 {'resumed': 91, 'copied': 95, 'built': 117}
+BUILD 304 324 EHReflect.RealLevel
+'EHReflect.ordinary_iff_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.maxErr_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 304 {'resumed': 91, 'copied': 95, 'built': 118}
+BUILD 305 324 EHReflect.Explicit
+'EHReflect.eventually_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.explicit_prime_disjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.explicit_central_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+EHReflect.explicit_prime_disjunction
+  (he :
+    ∀ (θ : ℝ),
+      0 < θ →
+        θ < 1 →
+          ∀ (A : ℕ),
+            ∃ C,
+              0 < C ∧
+                ∃ X₀,
+                  ∀ (X : ℕ),
+                    X₀ ≤ X →
+                      (∑ q ∈ {q ∈ Icc 1 X | ↑q ≤ ↑X ^ θ},
+                          (range (q + 1)).sup' ⋯ fun a =>
+                            if a < q then
+                              if a.Coprime q then
+                                |(∑ p ∈ range (X + 1), if Nat.Prime p ∧ p % q = a then Real.log ↑p else 0) -
+                                    ↑X / ↑q.totient|
+                              else 0
+                            else 0) ≤
+                        C * ↑X / Real.log ↑X ^ A) :
+  (∀ (X : ℕ), ∃ p, X ≤ p ∧ Nat.Prime p ∧ Nat.Prime (p + 2)) ∨
+    ∃ N₀,
+      ∀ (N : ℕ),
+        N₀ ≤ N →
+          N % 6 = 0 ∨ N % 6 = 4 →
+            (∃ p q, Nat.Prime p ∧ Nat.Prime q ∧ p + q = N) ∨ ∃ p q, Nat.Prime p ∧ Nat.Prime q ∧ p + q = N + 2
+
+WAVE 305 {'resumed': 91, 'copied': 95, 'built': 119}
+BUILD 306 324 EHReflect.PsiBase
+'EHReflect.Psi.proper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Psi.proper_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 306 {'resumed': 91, 'copied': 95, 'built': 120}
+BUILD 307 324 EHReflect.CollisionCount
+'EHReflect.Psi.one_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Psi.collisions_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 307 {'resumed': 91, 'copied': 95, 'built': 121}
+BUILD 308 324 EHReflect.CollisionMoment
+'EHReflect.Psi.proper_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 308 {'resumed': 91, 'copied': 95, 'built': 122}
+BUILD 309 324 EHReflect.CollisionScale
+'EHReflect.Psi.card_moduli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Psi.root_rapid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 309 {'resumed': 91, 'copied': 95, 'built': 123}
+BUILD 310 324 EHReflect.ProperRate
+'EHReflect.Psi.peak_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 310 {'resumed': 91, 'copied': 95, 'built': 124}
+BUILD 311 324 EHReflect.PsiLevels
+'EHReflect.Psi.level_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 311 {'resumed': 91, 'copied': 95, 'built': 125}
+BUILD 312 324 EHReflect.PsiStatement
+'EHReflect.ordinary_iff_mangoldt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.mangoldt_prime_disjunction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.mangoldt_central_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+EHReflect.mangoldt_prime_disjunction
+  (he :
+    ∀ (θ : ℝ),
+      0 < θ →
+        θ < 1 →
+          ∀ (A : ℕ),
+            ∃ C,
+              0 < C ∧
+                ∃ X₀,
+                  ∀ (X : ℕ),
+                    X₀ ≤ X →
+                      (∑ q ∈ {q ∈ Icc 1 X | ↑q ≤ ↑X ^ θ},
+                          (range (q + 1)).sup' ⋯ fun a =>
+                            if a < q then
+                              if a.Coprime q then
+                                |(∑ p ∈ range (X + 1), if p % q = a then ArithmeticFunction.vonMangoldt p else 0) -
+                                    ↑X / ↑q.totient|
+                              else 0
+                            else 0) ≤
+                        C * ↑X / Real.log ↑X ^ A) :
+  (∀ (X : ℕ), ∃ p, X ≤ p ∧ Nat.Prime p ∧ Nat.Prime (p + 2)) ∨
+    ∃ N₀,
+      ∀ (N : ℕ),
+        N₀ ≤ N →
+          N % 6 = 0 ∨ N % 6 = 4 →
+            (∃ p q, Nat.Prime p ∧ Nat.Prime q ∧ p + q = N) ∨ ∃ p q, Nat.Prime p ∧ Nat.Prime q ∧ p + q = N + 2
+
+WAVE 312 {'resumed': 91, 'copied': 95, 'built': 126}
+BUILD 313 324 EHReflect.CrossCheck
+'StandardProblem.theta_gap_or_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StandardProblem.psi_gap_or_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StandardProblem.theta_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StandardProblem.psi_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StandardProblem.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 313 {'resumed': 91, 'copied': 95, 'built': 127}
+BUILD 314 324 EHReflect.LevelPrimeQuadrature
+'EHReflect.Arithmetic.mertens_log_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.threshold_limit_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.cum_limit_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.PrimeBand.mass_limit_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.PrimeBand.approx_of_small_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.PrimeBand.limit_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 315 324 EHReflect.OneCosts
+'EHReflect.Resolution.Costs.mean_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Costs.rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 315 {'resumed': 91, 'copied': 95, 'built': 129}
+BUILD 316 324 EHReflect.OneProbe
+'EHReflect.Arithmetic.probe_limit_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.top_limit_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.top_plus_limit_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.Allowed.ratio_limit_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 316 {'resumed': 91, 'copied': 95, 'built': 130}
+BUILD 317 324 EHReflect.OneEstimate
+'EHReflect.Arithmetic.Mode.ordinary_band_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.ordinary_model_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Pack.payRapid_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Test.costRapid_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Test.totalRapid_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Test.observe_limit_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Test.observe_upper_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 317 {'resumed': 91, 'copied': 95, 'built': 131}
+BUILD 318 324 EHReflect.OneMoment
+'EHReflect.Arithmetic.PowerDomain.signed_limit_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.PowerDomain.margin_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.powers_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+BUILD 319 324 EHReflect.OneRank
+'EHReflect.Arithmetic.head_limit_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.rank_upper_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.PairRoom.eventual_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.mixed_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 319 {'resumed': 91, 'copied': 95, 'built': 133}
+BUILD 320 324 EHReflect.OneTail
+'EHReflect.Resolution.third_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.pair_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 320 {'resumed': 91, 'copied': 95, 'built': 134}
+BUILD 321 324 EHReflect.OneBoard
+'EHReflect.Resolution.from_boards' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 321 {'resumed': 91, 'copied': 95, 'built': 135}
+BUILD 322 324 EHReflect.OneConclusion
+'EHReflect.Resolution.eventually_of_refutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.result_at_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.fixed_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.fixed_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.fixed_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 322 {'resumed': 91, 'copied': 95, 'built': 136}
+BUILD 323 324 EHReflect.BothSides
+'StandardProblem.theta_both_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StandardProblem.psi_both_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StandardProblem.fixed_both_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WAVE 323 {'resumed': 91, 'copied': 95, 'built': 137}
+BUILD 324 324 EHReflect
+
+WAVE 324 {'resumed': 91, 'copied': 95, 'built': 138}
+ALL MODULES PASS {'resumed': 91, 'copied': 95, 'built': 138}
+Kernel declarations checked = 4404
+Theorems checked separately = 3176
+Theorem dependencies = [Quot.sound, propext, Classical.choice]
+Compiler-generated unsafe roots excluded = 717
+Kernel dependencies = [Quot.sound, propext, Classical.choice]
+AUDIT PASS
+PARTIAL auxiliary, outside all proof dependencies EHReflect.cube._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Arithmetic.Pack.forwardCost._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.SmoothCost._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.diff._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Limit.walk._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.least._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Moments.hereditary._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Arithmetic.words._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.fork._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.skipAt._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.greatest._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Moments.mon._unsafe_rec
+COMPILER ROOTS PASS

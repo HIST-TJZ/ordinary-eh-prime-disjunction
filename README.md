@@ -1,4 +1,18 @@
-# 普通 EH 下的差六素数与哥德巴赫全局二选一
+# 普通 EH 条件下的孪生素数或近似哥德巴赫二选一
+# Twin primes or approximate Goldbach under ordinary Elliott–Halberstam
+
+## 最新双侧结果 / Latest verified two-sided result (2026-12-27)
+
+假设普通 EH 猜想成立，则至少一个结论成立：无限多个精确差 2 素数对；或者每个充分大的 6 倍数 N 同时满足 (G(N−2) ∨ G(N)) ∧ (G(N) ∨ G(N+2))，且每个充分大的偶数距离某个真哥德巴赫数至多 2。G(N) 表示两个真素数之和。此为全局条件性析取，不单独证明任一分支，不证明无条件哥德巴赫猜想。
+
+Under ordinary EH alone, either infinitely many twin primes exist, or the two-sided alternatives hold on all sufficiently large multiples of six and every sufficiently large even integer is within distance 2 of a true Goldbach number.
+
+- [Exact statement and verification](twin-bothsides/README.md)
+- [Complete Lean source and audit archive](EH-TwinOrBothSides-verified-source.zip), SHA256 `90e569ac152de0b70feeb6e8aeb2b92f26df06f1f3b4edb97a3c8e7dc3a9e5a5`.
+- 324/324 modules; 46145 declarations replayed in an empty trust-zero kernel; graph verified; only standard axioms. No explicit numerical EH threshold is claimed for the twin-prime disjunction. Not external peer review.
+
+## Earlier gap-six and one-sided archives
+\r\n# 普通 EH 下的差六素数与哥德巴赫全局二选一
 
 本版本公开存档，仅用于研究时间戳与独立复核。用普通 Elliott–Halberstam 假设证明题目的全局二选一，并给出更强的中央三列结论。除全层级版外，本包证明了一个预先定义的固定有理层级 t < 1 已经足够。t 由非负表的无解条件确定，目前没有数值上界优于 1 的显式计算。每个入口可单独使用对数素数版或 von Mangoldt 版 EH。这里没有声称证明 EH、任何单一分支或 θ = 0.999999 的充分性。
 
