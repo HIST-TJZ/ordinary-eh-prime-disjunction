@@ -52,3 +52,10 @@ python3 verify_graph.py ../reports/dependencies.tsv
 ~~~
 
 这条命令只核对随包的图。证明、数学假设和复现环境应分别审查。独立复核结果见 reports/Independent_Verification.md。
+
+## Ordinary EH: twin-prime / N+2 disjunction (verified 2026-12-27)
+
+The independent [gap-two version](twin-plus2/README.md) proves under ordinary EH alone that either infinitely many twin prime pairs exist, or every sufficiently large multiple of six has N or N+2 a sum of two true primes. It includes the complete Lean 4.19 source, 323/323 module verification, the standard-axiom audit and empty-kernel replay. It does not claim either branch separately or a numerical level for this version. The earlier gap-six versions are unchanged.
+
+- [Complete source archive](EH-TwinOrAdjacent-plus2-verified-source.zip), SHA256 `e677257d08f7421370fa98381782ed0348821b9ca8083d6c3a9bc90df1613d08`.
+- [Scope and verification guide](twin-plus2/README.md).

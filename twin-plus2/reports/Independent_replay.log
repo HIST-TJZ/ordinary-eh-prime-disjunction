@@ -1,0 +1,32 @@
+Project modules = 323, unique safe declarations = 4360, excluded compiler roots = 729
+EHReflect.prime_disjunction closure = 44890, project ancestors including theorem = 3335
+Total closure = 46113, axioms = #[propext, Quot.sound, Classical.choice]
+Destination = empty trust-zero kernel environment
+Rechecking 46113 declarations
+Total constants in rebuilt kernel = 46696
+Rechecked EHReflect.prime_disjunction axioms = #[propext, Quot.sound, Classical.choice]
+REPLAY PASS
+Graph nodes 46113 edges 1162287 project 4360
+TARGET EHReflect.prime_disjunction closure 44890 project 3335 project_modules 295
+TARGET EHReflect.explicit_prime_disjunction closure 44909 project 3353 project_modules 297
+TARGET EHReflect.explicit_central_pair closure 44898 project 3342 project_modules 296
+TARGET EHReflect.mangoldt_prime_disjunction closure 45169 project 3433 project_modules 303
+TARGET EHReflect.mangoldt_central_pair closure 45158 project 3422 project_modules 303
+TARGET EHReflect.ordinary_iff_mangoldt closure 36316 project 153 project_modules 14
+TARGET StandardProblem.theta_gap_or_sums closure 44913 project 3357 project_modules 299
+TARGET StandardProblem.psi_gap_or_sums closure 45173 project 3437 project_modules 305
+TARGET StandardProblem.theta_central closure 44902 project 3346 project_modules 298
+TARGET StandardProblem.psi_central closure 45162 project 3426 project_modules 305
+TARGET StandardProblem.equivalence closure 36320 project 157 project_modules 16
+TARGET EHReflect.Resolution.fixed_resolution closure 41153 project 1571 project_modules 132
+TARGET EHReflect.Resolution.refutation closure 41857 project 1799 project_modules 162
+TARGET EHReflect.Resolution.from_boards closure 41467 project 2162 project_modules 217
+TARGET EHReflect.Resolution.eventually_of_refutes closure 41471 project 2166 project_modules 219
+TARGET EHReflect.Resolution.result_at_index closure 44980 project 3425 project_modules 302
+TARGET EHReflect.Resolution.fixed_result closure 45259 project 3523 project_modules 310
+TARGET EHReflect.Resolution.fixed_theta closure 44993 project 3437 project_modules 304
+TARGET EHReflect.Resolution.fixed_psi closure 45256 project 3520 project_modules 310
+Graph axioms Classical.choice, Quot.sound, propext
+Graph sha256 3059bafce65fea9bbb4875c95051b509c046e147a4807277a1deafce7a6bd4bd
+GRAPH PASS
+FULL REPLAY AND GRAPH PASS
