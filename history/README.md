@@ -1,0 +1,3 @@
+# Historical proof archive
+
+The earlier proof source trees, exact theorem statements, verification logs and ZIP archives are retained byte-for-byte under `gap6/`. They are not the featured results. The historical README is a snapshot of its original location, so any relative links to the active twin versions should be opened via the current root README. No mathematical proof was modified by this archival move.
