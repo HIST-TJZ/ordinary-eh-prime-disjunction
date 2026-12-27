@@ -1,0 +1,14 @@
+import EHReflect.K91ExpMoment
+#check List.sum_map_range
+#check List.sum_toFinset
+#check List.sum_map_toFinset
+#check List.toFinset_range
+#check Finset.sum_eq_multiset_sum
+#check List.sum_cons
+#check List.sum_range
+#check intervalIntegral.integral_finset_sum
+#check integral_exp_mul_Ioi
+#check MeasureTheory.integral_add_adjacent_intervals
+#check MeasureTheory.integral_union
+#check MeasureTheory.integral_Icc_eq_integral_Ioc
+#check MeasureTheory.integral_Ioc_eq_integral_Icc

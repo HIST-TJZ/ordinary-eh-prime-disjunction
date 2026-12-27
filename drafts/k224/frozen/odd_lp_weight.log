@@ -1,0 +1,8 @@
+True Optimization terminated successfully. (HiGHS Status 7: Optimal) vars 55 eq 66 ue 52 raw cap 105320.0
+exact cap 105320 productMass cap 2633/3 head 20 mixed 15
+True Optimization terminated successfully. (HiGHS Status 7: Optimal) vars 89 eq 113 ue 108 raw cap 105320.0
+exact cap 105320 productMass cap 2633/3 head 20 mixed 15
+True Optimization terminated successfully. (HiGHS Status 7: Optimal) vars 141 eq 188 ue 210 raw cap 105319.99999999999
+exact cap 105320 productMass cap 2633/3 head 20 mixed 15
+True Optimization terminated successfully. (HiGHS Status 7: Optimal) vars 216 eq 301 ue 382 raw cap 105320.00000000001
+True Optimization terminated successfully. (HiGHS Status 7: Optimal) vars 325 eq 471 ue 666 raw cap 105320.00000000006

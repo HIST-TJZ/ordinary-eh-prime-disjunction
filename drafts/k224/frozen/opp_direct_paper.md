@@ -1,0 +1,23 @@
+# Direct opposite focus using exact Bernstein square (paper)
+
+Original ABudgetOppSplitPoint uses broad |QF|≤2^rank, then Geo.probe M~2^(L+a), funding degree L+2a+6. For actual new compact-cut profile F, choose exact Bernstein polynomial P=curve D Fcoeff on [0,1], derivative residual ≤ε. Use K497 local weighted fine odd theorem, not generic face-zero moments. Same ordinary EH input, no posIndex integer requirement.
+
+On exact simplex sum1, Grid.evaluate gives QP = Σ_w basis D w * fd w Fcoeff. Grid.fd_null kills counts with zero entry. Let H_r(t)=Σ_{w∈counts(r,D), all w_i≥1} |fd w Fcoeff| D! mon(w,t). Then |QP|≤H_r. For every r>D, QP=H_r=0 (polynomial degree). H_r² divided by ∏t_i is an actual continuous polynomial: each squared pair yields coefficient ≥0 and integer exponents w_i+v_i−1≥1, and total grade of that monomial is 2D. Thus fine exchanged forward density c from fixed_density, using actual A-rate PolynomialRows and Family.moments200, has c[1]=0 (Bad via Board absent), and weighted interior yields
+  δodd =9(2D)^2·D(D+1+4G)·total200(A,f,f,m,2D)
+for G=ceil log2(2D), m=ceil log2(1/f). Since ranks r≤D, every odd r≤D and monomial of grade2D is covered; no zero exponent wall. Therefore ∫ c H_r²/prod ≤δodd ∫ H_r²/prod. Jensen on positive Bernstein basis weights sum1 gives H_r²≤Σ basis(fd)^2, and exact normalized monomial integral gives
+  (1/r!)∫ H_r²/prod ≤ D*mass(r,D,Fcoeff).
+Indeed ∫ mon(w)/prod=∏(1/w_i)/(D−1)! using exact factorial-scaled convolution; D! multiplies to D. Sum r odd≤D yields ≤D*sqEnergy D Fcoeff ≤S_B, where derivative coefficient slope≤B1 gives S_B≤B1² (degree normalization). This uses Jensen only for reference upper; using Jensen before dividing by prod in actual density would recreate zero exponent obstacle, hence explicit H² cross monomials essential.
+
+Actual Board bridge as ABudgetOppSplitPoint: if retained switch row has first list length1 (prime), last list odd, then same label front false row with middle list = B length2, d≤least middle (Board.window), weight switch≤32 front weight. Last list least≥ρ. For front false row, exchanged orientation last first, actual fine shield f≤d gives square(f,middle)=1 on relevant labels. For each odd rank r≤D, Family.exact with continuous polynomial H²/prod at fine width f, 50 f r≤1, gives actual marked test limit ∫cH²/prod; divide by r!, preserving actual nonnegative domination. Grid.evaluate gives homogeneous Qpoly on arbitrary last sum s≈1. Since at retained labels last sum→1 uniformly, fixed finite ranks r≤D and positive bounded coords, QP−Qhomogeneous→0 uniformly by polynomial continuity; rank>D QP identically zero (ordinary finite difference). Actual front unweighted row mass on subset is bounded by Lattice.tolerance(Other at b=d, exchanged last first, ρ,τ=0) for constant test1; d≤ρ/200. Thus replacing QP by homogeneous Q changes weighted squared eval by o(1), and
+   limsup front.eval(1_subset |QP|²)≤ δodd S_B.
+
+Reference rough mass bound: for u=ρ/2 define h_u(s)=Σ_{r≥1}natInt_{r−1}(u,s,1), finite since all coordinates≥u. Size mark cancellation on simplex gives exact renewal
+   s h_u(s)=1_{s≥u}+∫_u^s h_u(s−x)dx,
+with h_u(s)=0 for s<u. Induction on floor(s/u) yields h≤1/u (integral support x≤s−u); rank1 atom included. Source NaturalMeasure already implements marked_density and natInt_atom; no distribution assumption. Thus actual front.eval 1_subset ≤17/d*(2/ρ)+o(1) under old Sharp guard and actual Other. Cauchy:
+   limsup retained switch.eval(single first*|QP(last)|)
+      ≤ 32 sqrt[ (34/(dρ)) · δodd S_B ].
+The density uses same fine width f and A as main, not a separate power-of-two posIndex.
+
+For residual R=F−P on [0,1], choose continuous compact smooth extension cutoff≥2; derivative bound ε on [0,1] (from Bernstein cut), and same actual trim with both lists min≥ρ. Lattice.tolerance at scope ρ/400 using actual switched rank estimate (old guard17) and refSq_bound gives eval trim Q(R)^2≤6800/ρ·ε²+o(1). Constant mass ≤17/(ρ/400)·2/ρ=13600/ρ² by renewal bound. Cauchy pays residual ≤sqrt(92480000/ρ³) ε. At L≤30, choose ρ≥2^-L and actual cutoff error ε (D2^14 ε<2^-63 at L26; D2^15+ much tinier). This extension on arbitrary sum 1+o(1) handled by continuity and unitRows; no sup 2^rank error. Exact limit equality between blend and focus from OppLimit.reflected_limit unaffected by new polynomial profile since sym relation holds on simplex; then direct focus bound<5/16 gives contradiction.
+
+Status paper. Requires D/E/B independent source audit and new formal transport. This is not an extra analytic premise, but new proof of opposite funding and renewal bound. Retained mass and bridge same actual Board algebra.
