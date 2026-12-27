@@ -11,6 +11,15 @@ Under ordinary EH alone, either infinitely many twin primes exist, or the two-si
 - [Complete Lean source and audit archive](EH-TwinOrBothSides-verified-source.zip), SHA256 `90e569ac152de0b70feeb6e8aeb2b92f26df06f1f3b4edb97a3c8e7dc3a9e5a5`.
 - 324/324 modules; 46145 declarations replayed in an empty trust-zero kernel; graph verified; only standard axioms. No explicit numerical EH threshold is claimed for the twin-prime disjunction. Not external peer review.
 
+## Verified extension: exact gap six or all-even two-sided approximate Goldbach (2026-12-27)
+
+Under ordinary EH alone, either infinitely many prime pairs p,p+6 exist, or for every sufficiently large even integer N both (G(N-6) or G(N)) and (G(N) or G(N+6)) hold. G denotes a sum of two genuine primes. This global disjunction asserts neither branch separately and does not establish exact Goldbach for every N.
+
+- [Exact statement and verification](gap6-all-even-bothsides/README.md)
+- [Complete Lean source and audit archive](EH-Gap6AllEven-bothsides-verified.zip), SHA256 `a4d98ac130b660a26691fe98cca5b2bbca14694a817bb28b438fc4684d0ebac3`.
+- 324/324 modules; 3161 separately audited theorems; 46155 declarations replayed in an empty trust-zero kernel; graph verified with only standard axioms. No explicit numerical EH threshold is claimed for this extension. Not external peer review.
+
+
 ## Earlier gap-six and one-sided archives
 
 ### 普通 EH 下的差六素数与哥德巴赫全局二选一
