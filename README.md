@@ -83,3 +83,7 @@ The independent [gap-two version](twin-plus2/README.md) proves under ordinary EH
 
 - [Complete source archive](EH-TwinOrAdjacent-plus2-verified-source.zip), SHA256 `e677257d08f7421370fa98381782ed0348821b9ca8083d6c3a9bc90df1613d08`.
 - [Scope and verification guide](twin-plus2/README.md).
+
+## Explicit ordinary EH level: gap-six disjunction (verified v38, 2026-12-27)
+
+The independent [v38 verification package](explicit-level-v38/README.md) proves the gap-six / adjacent Goldbach disjunction for sufficiently large multiples of six under ordinary EH at any fixed exponent theta >= 1 - 2^(-13378), theta < 1. The previous results remain unchanged. The 767-module Lean audit, empty-kernel replay and dependency graph passed; this is conditional, with neither branch claimed separately.
