@@ -20,6 +20,14 @@ This is a global inclusive disjunction, not a proof of either branch separately,
 - [双侧完整核验压缩包 / Two-sided verification archive](EH-TwinOrBothSides-verified-source.zip)
 - 324 modules, 46145 declarations independently replayed in an empty trust-zero kernel, dependency graph audited, standard axioms only.
 
+## Explicit fixed-level ordinary EH: K = 898
+
+The independently kernel-replayed gap-2 theorem now needs only ordinary EH at a fixed exponent `1 − 2^(-898) ≤ θ < 1` (log-prime or von Mangoldt formulation). It gives the same inclusive twin-primes OR two-sided/nearby-Goldbach conclusion above. It does not establish either branch individually or unconditional EH.
+
+- [Verified fixed-level statement and complete source](twin-explicit-k898/README.md)
+- [Source and verification ZIP](EH-twin-K898-verified.zip)
+- 1,101 source modules plus root; 58,365 dependencies replayed in an empty trust-zero kernel; independent graph audit passed. Standard axioms only.
+
 ## 单侧版本 / One-sided N+2 variant
 
 - [单侧证明 / Verified statement and source](twin-plus2/README.md)
