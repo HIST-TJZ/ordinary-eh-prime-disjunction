@@ -1,0 +1,344 @@
+def StandardProblem.GapOrSums :
+  Prop :=
+  Or
+    (forall (X : Nat),
+    Exists
+      (fun (p : Nat) => And (LE.le X p) (And (Nat.Prime p) (Nat.Prime (HAdd.hAdd p (OfNat.ofNat 6))))))
+    (Exists
+      (fun (N₀ : Nat) =>
+      forall (N : Nat),
+      LE.le N₀ N → Dvd.dvd (OfNat.ofNat 6) N → Or
+        (Exists
+          (fun (p : Nat) =>
+          Exists (fun (q : Nat) => And (Nat.Prime p) (And (Nat.Prime q) (Eq (HAdd.hAdd p q) N)))))
+        (Exists
+          (fun (p : Nat) =>
+          Exists
+            (fun (q : Nat) =>
+            And (Nat.Prime p) (And (Nat.Prime q) (Eq (HAdd.hAdd p q) (HAdd.hAdd N (OfNat.ofNat 6)))))))))
+
+def StandardProblem.CentralPair :
+  Prop :=
+  Exists
+    (fun (N₀ : Nat) =>
+    forall (N : Nat),
+    LE.le N₀ N → Dvd.dvd (OfNat.ofNat 6) N → Exists
+      (fun (n : Nat) =>
+      And (LE.le N (HMul.hMul (OfNat.ofNat 3) n))
+        (And (LE.le (HMul.hMul (OfNat.ofNat 3) n) (HMul.hMul (OfNat.ofNat 2) N))
+          (Or (And (Nat.Prime n) (Nat.Prime (HSub.hSub N n)))
+            (Or (And (Nat.Prime n) (Nat.Prime (HSub.hSub (HAdd.hAdd N (OfNat.ofNat 6)) n)))
+              (And (Nat.Prime (HSub.hSub N n))
+                (Nat.Prime (HSub.hSub (HAdd.hAdd N (OfNat.ofNat 6)) n))))))))
+
+def StandardProblem.ThetaAt (x._@.Mathlib.Data.Real.Basic._hyg.287.309 : Real) : Prop :=
+  forall (A : Nat),
+  Exists
+    (fun (C : Real) =>
+    And (LT.lt (OfNat.ofNat 0) C)
+      (Exists
+        (fun (X₀ : Nat) =>
+        forall (X : Nat),
+        LE.le X₀ X → LE.le
+          (Finset.sum
+            (Finset.filter
+              (fun (q : Nat) =>
+              LE.le (Nat.cast q) (HPow.hPow (Nat.cast X) x._@.Mathlib.Data.Real.Basic._hyg.287.309))
+              (Finset.Icc (OfNat.ofNat 1) X))
+            (fun (q : Nat) =>
+            Finset.sup' (Finset.range (HAdd.hAdd q (OfNat.ofNat 1))) _
+              (fun (a : Nat) =>
+              ite (LT.lt a q)
+                (ite (Nat.Coprime a q)
+                  (abs
+                    (HSub.hSub
+                      (Finset.sum (Finset.range (HAdd.hAdd X (OfNat.ofNat 1)))
+                        (fun (p : Nat) =>
+                        ite (And (Nat.Prime p) (Eq (HMod.hMod p q) a)) (Real.log (Nat.cast p))
+                          (OfNat.ofNat 0))) (HDiv.hDiv (Nat.cast X) (Nat.cast (Nat.totient q)))))
+                  (OfNat.ofNat 0)) (OfNat.ofNat 0))))
+          (HDiv.hDiv (HMul.hMul C (Nat.cast X)) (HPow.hPow (Real.log (Nat.cast X)) A)))))
+
+def StandardProblem.PsiAt (x._@.Mathlib.Data.Real.Basic._hyg.287.309 : Real) : Prop :=
+  forall (A : Nat),
+  Exists
+    (fun (C : Real) =>
+    And (LT.lt (OfNat.ofNat 0) C)
+      (Exists
+        (fun (X₀ : Nat) =>
+        forall (X : Nat),
+        LE.le X₀ X → LE.le
+          (Finset.sum
+            (Finset.filter
+              (fun (q : Nat) =>
+              LE.le (Nat.cast q) (HPow.hPow (Nat.cast X) x._@.Mathlib.Data.Real.Basic._hyg.287.309))
+              (Finset.Icc (OfNat.ofNat 1) X))
+            (fun (q : Nat) =>
+            Finset.sup' (Finset.range (HAdd.hAdd q (OfNat.ofNat 1))) _
+              (fun (a : Nat) =>
+              ite (LT.lt a q)
+                (ite (Nat.Coprime a q)
+                  (abs
+                    (HSub.hSub
+                      (Finset.sum (Finset.range (HAdd.hAdd X (OfNat.ofNat 1)))
+                        (fun (n : Nat) =>
+                        ite (Eq (HMod.hMod n q) a) (DFunLike.coe ArithmeticFunction.vonMangoldt n)
+                          (OfNat.ofNat 0))) (HDiv.hDiv (Nat.cast X) (Nat.cast (Nat.totient q)))))
+                  (OfNat.ofNat 0)) (OfNat.ofNat 0))))
+          (HDiv.hDiv (HMul.hMul C (Nat.cast X)) (HPow.hPow (Real.log (Nat.cast X)) A)))))
+
+def StandardProblem.FixedResult (x._@.Mathlib.Data.Real.Basic._hyg.287.309 : Real) : Prop :=
+  And (LT.lt (OfNat.ofNat 0) x._@.Mathlib.Data.Real.Basic._hyg.287.309)
+    (And (LT.lt x._@.Mathlib.Data.Real.Basic._hyg.287.309 (OfNat.ofNat 1))
+      (forall (θ : Real),
+      LE.le x._@.Mathlib.Data.Real.Basic._hyg.287.309 θ → LT.lt θ (OfNat.ofNat 1) → Or
+          (StandardProblem.ThetaAt θ) (StandardProblem.PsiAt θ) →
+      And StandardProblem.CentralPair StandardProblem.GapOrSums))
+
+def EHReflect.Resolution.exponent :
+  Real :=
+  HDiv.hDiv (Nat.cast (HSub.hSub (EHReflect.Resolution.level EHReflect.Resolution.index) (OfNat.ofNat 1)))
+    (Nat.cast (EHReflect.Resolution.level EHReflect.Resolution.index))
+
+theorem EHReflect.prime_disjunction (he : EHReflect.OrdinaryEH) :
+  Or
+    (forall (X : Nat),
+    Exists
+      (fun (p : Nat) => And (LE.le X p) (And (Nat.Prime p) (Nat.Prime (HAdd.hAdd p (OfNat.ofNat 6))))))
+    (Exists
+      (fun (N₀ : Nat) =>
+      forall (N : Nat),
+      LE.le N₀ N → Dvd.dvd (OfNat.ofNat 6) N → Or
+        (Exists
+          (fun (p : Nat) =>
+          Exists (fun (q : Nat) => And (Nat.Prime p) (And (Nat.Prime q) (Eq (HAdd.hAdd p q) N)))))
+        (Exists
+          (fun (p : Nat) =>
+          Exists
+            (fun (q : Nat) =>
+            And (Nat.Prime p)
+              (And (Nat.Prime q) (Eq (HAdd.hAdd p q) (HAdd.hAdd N (OfNat.ofNat 6))))))))) :=
+  _
+
+theorem EHReflect.explicit_prime_disjunction (he :
+    (forall (θ : Real),
+    LT.lt (OfNat.ofNat 0) θ → LT.lt θ (OfNat.ofNat 1) → (forall (A : Nat),
+    Exists
+      (fun (C : Real) =>
+      And (LT.lt (OfNat.ofNat 0) C)
+        (Exists
+          (fun (X₀ : Nat) =>
+          forall (X : Nat),
+          LE.le X₀ X → LE.le
+            (Finset.sum
+              (Finset.filter (fun (q : Nat) => LE.le (Nat.cast q) (HPow.hPow (Nat.cast X) θ))
+                (Finset.Icc (OfNat.ofNat 1) X))
+              (fun (q : Nat) =>
+              Finset.sup' (Finset.range (HAdd.hAdd q (OfNat.ofNat 1))) _
+                (fun (a : Nat) =>
+                ite (LT.lt a q)
+                  (ite (Nat.Coprime a q)
+                    (abs
+                      (HSub.hSub
+                        (Finset.sum (Finset.range (HAdd.hAdd X (OfNat.ofNat 1)))
+                          (fun (p : Nat) =>
+                          ite (And (Nat.Prime p) (Eq (HMod.hMod p q) a)) (Real.log (Nat.cast p))
+                            (OfNat.ofNat 0))) (HDiv.hDiv (Nat.cast X) (Nat.cast (Nat.totient q)))))
+                    (OfNat.ofNat 0)) (OfNat.ofNat 0))))
+            (HDiv.hDiv (HMul.hMul C (Nat.cast X)) (HPow.hPow (Real.log (Nat.cast X)) A)))))))) :
+  Or
+    (forall (X : Nat),
+    Exists
+      (fun (p : Nat) => And (LE.le X p) (And (Nat.Prime p) (Nat.Prime (HAdd.hAdd p (OfNat.ofNat 6))))))
+    (Exists
+      (fun (N₀ : Nat) =>
+      forall (N : Nat),
+      LE.le N₀ N → Dvd.dvd (OfNat.ofNat 6) N → Or
+        (Exists
+          (fun (p : Nat) =>
+          Exists (fun (q : Nat) => And (Nat.Prime p) (And (Nat.Prime q) (Eq (HAdd.hAdd p q) N)))))
+        (Exists
+          (fun (p : Nat) =>
+          Exists
+            (fun (q : Nat) =>
+            And (Nat.Prime p)
+              (And (Nat.Prime q) (Eq (HAdd.hAdd p q) (HAdd.hAdd N (OfNat.ofNat 6))))))))) :=
+  _
+
+theorem EHReflect.explicit_central_pair (he :
+    (forall (θ : Real),
+    LT.lt (OfNat.ofNat 0) θ → LT.lt θ (OfNat.ofNat 1) → (forall (A : Nat),
+    Exists
+      (fun (C : Real) =>
+      And (LT.lt (OfNat.ofNat 0) C)
+        (Exists
+          (fun (X₀ : Nat) =>
+          forall (X : Nat),
+          LE.le X₀ X → LE.le
+            (Finset.sum
+              (Finset.filter (fun (q : Nat) => LE.le (Nat.cast q) (HPow.hPow (Nat.cast X) θ))
+                (Finset.Icc (OfNat.ofNat 1) X))
+              (fun (q : Nat) =>
+              Finset.sup' (Finset.range (HAdd.hAdd q (OfNat.ofNat 1))) _
+                (fun (a : Nat) =>
+                ite (LT.lt a q)
+                  (ite (Nat.Coprime a q)
+                    (abs
+                      (HSub.hSub
+                        (Finset.sum (Finset.range (HAdd.hAdd X (OfNat.ofNat 1)))
+                          (fun (p : Nat) =>
+                          ite (And (Nat.Prime p) (Eq (HMod.hMod p q) a)) (Real.log (Nat.cast p))
+                            (OfNat.ofNat 0))) (HDiv.hDiv (Nat.cast X) (Nat.cast (Nat.totient q)))))
+                    (OfNat.ofNat 0)) (OfNat.ofNat 0))))
+            (HDiv.hDiv (HMul.hMul C (Nat.cast X)) (HPow.hPow (Real.log (Nat.cast X)) A)))))))) :
+  Exists
+    (fun (N₀ : Nat) =>
+    forall (N : Nat),
+    LE.le N₀ N → Dvd.dvd (OfNat.ofNat 6) N → Exists
+      (fun (n : Nat) =>
+      And (LE.le N (HMul.hMul (OfNat.ofNat 3) n))
+        (And (LE.le (HMul.hMul (OfNat.ofNat 3) n) (HMul.hMul (OfNat.ofNat 2) N))
+          (Or (And (Nat.Prime n) (Nat.Prime (HSub.hSub N n)))
+            (Or (And (Nat.Prime n) (Nat.Prime (HSub.hSub (HAdd.hAdd N (OfNat.ofNat 6)) n)))
+              (And (Nat.Prime (HSub.hSub N n))
+                (Nat.Prime (HSub.hSub (HAdd.hAdd N (OfNat.ofNat 6)) n)))))))) :=
+  _
+
+theorem EHReflect.mangoldt_prime_disjunction (he :
+    (forall (θ : Real),
+    LT.lt (OfNat.ofNat 0) θ → LT.lt θ (OfNat.ofNat 1) → (forall (A : Nat),
+    Exists
+      (fun (C : Real) =>
+      And (LT.lt (OfNat.ofNat 0) C)
+        (Exists
+          (fun (X₀ : Nat) =>
+          forall (X : Nat),
+          LE.le X₀ X → LE.le
+            (Finset.sum
+              (Finset.filter (fun (q : Nat) => LE.le (Nat.cast q) (HPow.hPow (Nat.cast X) θ))
+                (Finset.Icc (OfNat.ofNat 1) X))
+              (fun (q : Nat) =>
+              Finset.sup' (Finset.range (HAdd.hAdd q (OfNat.ofNat 1))) _
+                (fun (a : Nat) =>
+                ite (LT.lt a q)
+                  (ite (Nat.Coprime a q)
+                    (abs
+                      (HSub.hSub
+                        (Finset.sum (Finset.range (HAdd.hAdd X (OfNat.ofNat 1)))
+                          (fun (n : Nat) =>
+                          ite (Eq (HMod.hMod n q) a) (DFunLike.coe ArithmeticFunction.vonMangoldt n)
+                            (OfNat.ofNat 0))) (HDiv.hDiv (Nat.cast X) (Nat.cast (Nat.totient q)))))
+                    (OfNat.ofNat 0)) (OfNat.ofNat 0))))
+            (HDiv.hDiv (HMul.hMul C (Nat.cast X)) (HPow.hPow (Real.log (Nat.cast X)) A)))))))) :
+  Or
+    (forall (X : Nat),
+    Exists
+      (fun (p : Nat) => And (LE.le X p) (And (Nat.Prime p) (Nat.Prime (HAdd.hAdd p (OfNat.ofNat 6))))))
+    (Exists
+      (fun (N₀ : Nat) =>
+      forall (N : Nat),
+      LE.le N₀ N → Dvd.dvd (OfNat.ofNat 6) N → Or
+        (Exists
+          (fun (p : Nat) =>
+          Exists (fun (q : Nat) => And (Nat.Prime p) (And (Nat.Prime q) (Eq (HAdd.hAdd p q) N)))))
+        (Exists
+          (fun (p : Nat) =>
+          Exists
+            (fun (q : Nat) =>
+            And (Nat.Prime p)
+              (And (Nat.Prime q) (Eq (HAdd.hAdd p q) (HAdd.hAdd N (OfNat.ofNat 6))))))))) :=
+  _
+
+theorem EHReflect.mangoldt_central_pair (he :
+    (forall (θ : Real),
+    LT.lt (OfNat.ofNat 0) θ → LT.lt θ (OfNat.ofNat 1) → (forall (A : Nat),
+    Exists
+      (fun (C : Real) =>
+      And (LT.lt (OfNat.ofNat 0) C)
+        (Exists
+          (fun (X₀ : Nat) =>
+          forall (X : Nat),
+          LE.le X₀ X → LE.le
+            (Finset.sum
+              (Finset.filter (fun (q : Nat) => LE.le (Nat.cast q) (HPow.hPow (Nat.cast X) θ))
+                (Finset.Icc (OfNat.ofNat 1) X))
+              (fun (q : Nat) =>
+              Finset.sup' (Finset.range (HAdd.hAdd q (OfNat.ofNat 1))) _
+                (fun (a : Nat) =>
+                ite (LT.lt a q)
+                  (ite (Nat.Coprime a q)
+                    (abs
+                      (HSub.hSub
+                        (Finset.sum (Finset.range (HAdd.hAdd X (OfNat.ofNat 1)))
+                          (fun (n : Nat) =>
+                          ite (Eq (HMod.hMod n q) a) (DFunLike.coe ArithmeticFunction.vonMangoldt n)
+                            (OfNat.ofNat 0))) (HDiv.hDiv (Nat.cast X) (Nat.cast (Nat.totient q)))))
+                    (OfNat.ofNat 0)) (OfNat.ofNat 0))))
+            (HDiv.hDiv (HMul.hMul C (Nat.cast X)) (HPow.hPow (Real.log (Nat.cast X)) A)))))))) :
+  Exists
+    (fun (N₀ : Nat) =>
+    forall (N : Nat),
+    LE.le N₀ N → Dvd.dvd (OfNat.ofNat 6) N → Exists
+      (fun (n : Nat) =>
+      And (LE.le N (HMul.hMul (OfNat.ofNat 3) n))
+        (And (LE.le (HMul.hMul (OfNat.ofNat 3) n) (HMul.hMul (OfNat.ofNat 2) N))
+          (Or (And (Nat.Prime n) (Nat.Prime (HSub.hSub N n)))
+            (Or (And (Nat.Prime n) (Nat.Prime (HSub.hSub (HAdd.hAdd N (OfNat.ofNat 6)) n)))
+              (And (Nat.Prime (HSub.hSub N n))
+                (Nat.Prime (HSub.hSub (HAdd.hAdd N (OfNat.ofNat 6)) n)))))))) :=
+  _
+
+theorem EHReflect.ordinary_iff_mangoldt : Iff EHReflect.OrdinaryEH EHReflect.MangoldtEH := _
+
+theorem StandardProblem.theta_gap_or_sums : StandardProblem.ThetaEH → StandardProblem.GapOrSums := _
+
+theorem StandardProblem.psi_gap_or_sums : StandardProblem.PsiEH → StandardProblem.GapOrSums := _
+
+theorem StandardProblem.theta_central : StandardProblem.ThetaEH → StandardProblem.CentralPair := _
+
+theorem StandardProblem.psi_central : StandardProblem.PsiEH → StandardProblem.CentralPair := _
+
+theorem StandardProblem.equivalence : Iff StandardProblem.ThetaEH StandardProblem.PsiEH := _
+
+theorem EHReflect.Resolution.fixed_resolution.{u_1} (β : Type u_1) (u : Ultrafilter Nat)
+  (r : EHReflect.Resolution.Rates) :
+  Exists (fun (n : Nat) => EHReflect.Resolution.Refutes β u r n) :=
+  _
+
+theorem EHReflect.Resolution.refutation :
+  EHReflect.Resolution.Refutes EHReflect.Arithmetic.Label EHReflect.Resolution.anchor
+    (EHReflect.Resolution.Costs.rates EHReflect.Resolution.constants) EHReflect.Resolution.index :=
+  _
+
+theorem EHReflect.Resolution.from_boards :
+  forall {n : Nat} {u : Ultrafilter Nat} {S : Nat → Nat} (c : EHReflect.Resolution.Costs),
+  LE.le (OfNat.ofNat 64) n → EHReflect.EHAt (EHReflect.Resolution.level n) → Filter.Tendsto S
+      (Ultrafilter.toFilter u) Filter.atTop →
+  (forall (i : Nat), EHReflect.Bad (S i)) → EHReflect.Resolution.Evidence u
+    (EHReflect.Resolution.Costs.rates c) (EHReflect.Path.rad n)
+    (EHReflect.Resolution.reflectTables u S) :=
+  _
+
+theorem EHReflect.Resolution.eventually_of_refutes :
+  forall {c : EHReflect.Resolution.Costs} {n : Nat},
+  EHReflect.Resolution.Refutes EHReflect.Arithmetic.Label EHReflect.Resolution.anchor
+      (EHReflect.Resolution.Costs.rates c) n →
+  EHReflect.EHAt (EHReflect.Resolution.level n) → Filter.Eventually
+    (fun (X : Nat) => Not (EHReflect.Bad X)) Filter.atTop :=
+  _
+
+theorem EHReflect.Resolution.result_at_index (he :
+    EHReflect.EHAt (EHReflect.Resolution.level EHReflect.Resolution.index)) :
+  And StandardProblem.CentralPair StandardProblem.GapOrSums :=
+  _
+
+theorem EHReflect.Resolution.fixed_result : StandardProblem.FixedResult EHReflect.Resolution.exponent := _
+
+theorem EHReflect.Resolution.fixed_theta (he : StandardProblem.ThetaAt EHReflect.Resolution.exponent) :
+  And StandardProblem.CentralPair StandardProblem.GapOrSums :=
+  _
+
+theorem EHReflect.Resolution.fixed_psi (he : StandardProblem.PsiAt EHReflect.Resolution.exponent) :
+  And StandardProblem.CentralPair StandardProblem.GapOrSums :=
+  _
+
