@@ -1,0 +1,677 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+dependency Cli 02dbd02bc00ec4916e99b04b2245b30200e200d0
+dependency LeanSearchClient 25078369972d295301f5a1e53c3e5850cf6d9d4c
+dependency Qq fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02
+dependency aesop 5d50b08dedd7d69b3d9b3176e0d58a23af228884
+dependency batteries f5d04a9c4973d401c8c92500711518f7c656f034
+dependency importGraph e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b
+dependency plausible 77e08eddc486491d7b9e470926b3dbe50319451a
+dependency proofwidgets c4919189477c3221e6a204008998b0d724f49904
+CHECKER check.py sha256 22c58cd3aa9b213b162a50c406dad289a6c2b6fdd2eaed8f352e6c0cb7dcd99d
+CHECKER verify_graph.py sha256 4c006b113a4f81be87c457d3cdd6f2464960327c71dd0a49a493f6b2e54ea2f6
+CHECKER Audit.lean sha256 13233c54a1c0578f98ecf106002b0db88e758be4916e25197b3313f73e0353df
+CHECKER CompilerAudit.lean sha256 db9c528bcc589bb2d5d2539198ced353a33227bf8e5045c5bf6ecaacfad66960
+CHECKER Replay.lean sha256 6b87f54cdba5f8f5d55853e5c72aace18e2016eaa73b41348988544ee4647ba3
+CHECKER lakefile.toml sha256 59f5bb7b831762c6381877fe2009aa52743aa6403c6fe3a3aa25ce8141ad0589
+CHECKER lean-toolchain sha256 55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea
+MODULE EHReflect.DoubleContract sha256 c2b2722879b63441b95869ee2fefeac5d7b30d3fa676b8a80045abe8ec1bdc86
+MODULE EHReflect.FifthContract sha256 c50cae5bdfd024b8048722c6889fabef08a0db140c0833341e7fd3011e2083dd
+MODULE EHReflect.GeoContract sha256 b3e1b0c40882f91121649ef6413904a52ac861f57e8a9c9463ffd0556ad6b854
+MODULE EHReflect.MirrorContract sha256 26e6edeff4c3cde36acfacf9d322dcfc517ca75565d60c0b510023dee9efdf0a
+MODULE EHReflect.QuantJet sha256 19b3305fd47ccc249105d0035b07c59c7f750460c4a6a184e0180b16868e4d5d
+'EHReflect.Resolution.Jet.smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Jet.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantLevel sha256 38ccb363f470f8b30ef6a03d6247b0ceb6e74c74e5cf5da6fafdd89496c66a4e
+'EHReflect.Resolution.thresholdAt_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantSeries sha256 492e0b5d266403bf533d6c3d689ecdc6d9cb78719fa6da1dee9dfcbd4627829f
+'EHReflect.Four.tail_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Four.pair_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SizedContract sha256 132b89ead6c721c122b8619fc4c78363462a4ea3252db4ed60ec3271eaf6161d
+MODULE EHReflect.SpeedContract sha256 9325ffaca6c4878da888befddd488e569c3439f262d8e4ef858a40fb0aa1630f
+MODULE EHReflect.TiltContract sha256 3534707e7f41b4a73774220b6088b74b26603f8c0a80b9587debc594c0599696
+MODULE EHReflect.TowerContract sha256 5140a2744db8a58ffbc44523bbac5683a1bc6d9db3fb8ad5083e735660e7fbe1
+MODULE EHReflect.QuantBands sha256 2951cf9adc78e75a03b0d2045f5fda33d88d4494a0eaa390ba2aced6383b1dd2
+'EHReflect.Four.priced_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantGlue sha256 15af2e89d9e39354f5e84286eed2c3fcceebca860f65e5a7577e1abd7eaad4c5
+'EHReflect.Resolution.glue_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.glue_denom' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantJetRules sha256 8b9980ffc7a3408e1c800aadf7472c8a9a2fd8489dc2a236f385eb89cf7b778a
+'EHReflect.Resolution.Jet.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Jet.affine_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantHalf sha256 758a11faeff990adbe01f3f0ed999c2478d45420674d29c2a0d8cd4a9be695c2
+'EHReflect.Four.charge_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantTransition sha256 82c79f899111947df0355911ac4dc611af5952867cc3da2d18f1120932dfbbf4
+'EHReflect.Resolution.transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.base_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.reverse_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.profile_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantCosts sha256 ce39764449ac4691465f3b2f5eadc710af7eabe12e2f03d287b8e1fcec2be73a
+'EHReflect.Resolution.explicitCosts' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantGain sha256 cad848dad7798bfb443078f82d10f664f83ee7764f77a7e9e0245b5d3b65f6cc
+'EHReflect.Resolution.gain_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantTrim sha256 25b4d0632d6b44ab40843853381b585761506010e767d16abb3e924deab556ee
+'EHReflect.Resolution.trim_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantCompact sha256 cfc5198d22e249c1810429b1d6e3d9eaeb371acb32501ed537b195b36d12dfef
+'EHReflect.Resolution.retained_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantMixed sha256 78599a2aae48427eea331ebeb926aca2eec03376828c69602e281044158a9f8d
+'EHReflect.Resolution.trim_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantEven sha256 98abaf87931a6534d464ceced61ba0ff061fbd3c445d97804ff69a163c194a79
+'EHReflect.Resolution.removed_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.loss_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantObstruction sha256 5b24e568be9be438a16f9b330e02c9c599f0de20168ca3d053ec114c033bfce4
+'EHReflect.Resolution.tested_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantFace sha256 1db1f2b5063ec0843676897aa2d943364b48ebd4333103c96f2c87c198c5d35a
+'EHReflect.Resolution.third_unweight' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantBranch sha256 f39401372b2e06c048731e908cb19fe01acbc8c9a662e4897f87255fa5336fdd
+'EHReflect.Resolution.branch_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.column_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantThird sha256 416332832cba80c841f8aac5d1c9c1c85d8777850cb39dbb5e634c61c57ff896
+'EHReflect.Resolution.fine_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.pay_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantNumbers sha256 a79af35c9927b4db20c725cd4605f86645cf2ba38118e0e22331875f1e014e90
+'EHReflect.Resolution.payIndex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.precision_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantSwitch sha256 ce74cff03327a1e24af6f7e311144a7342e9a548b660e50a38ac2eb20280194f
+'EHReflect.Resolution.switch_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.switch_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantRear sha256 a7c387159c68d8828ba747488db7fad5e831fdc1d8f47d584962d2b1d315755f
+'EHReflect.Resolution.rear_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.even_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.pay_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantFinite sha256 e838247822575362f9210b71af14647793c42015a47e5497b9760a0d4d5d0963
+'EHReflect.Resolution.RanksBudget.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Certificate.refutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantChoices sha256 c1f3848be1cdcc883d575a257fb78f206fa33cc9644cbba6f52bf312280cddf9
+'EHReflect.Resolution.explicit_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantFormula sha256 42bd638ec018054c43e9702c7807ce84c75ac87025f753b5a9f735a20297ee1f
+'EHReflect.Resolution.formula_refutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantFourth sha256 5e0588bbf7841516462731ff5a2a618a4bab8a97836512ccc4e3a92316c4efe5
+'EHReflect.Resolution.priced_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.QuantConclusion sha256 afd54d195d2c28e9197276c5d77f88df5f58e5f8dc720289975257f127ed2c31
+'EHReflect.Resolution.numeric_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.explicitThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.explicit_refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.calculated_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.calculated_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.calculated_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.calculated_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.TowerEnclosure sha256 488ebf50891286b18e5cd7c9d5a8cc715a09c46b1aaabe78a73a93be05f6f63b
+'EHReflect.Resolution.Tower.Up.eighth' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.TowerJets sha256 c365e526a213502c17a3c0ecb9a00d72c41a78aa96f35134418e4e0c8fde400e
+'EHReflect.Resolution.Tower.upT6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tower.upT5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tower.upT4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tower.upT2' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.TowerRates sha256 901f91f5ce5d9dc1a3ea451f97869fc9bb57bb5159cdee8c0ae751751fe57250
+'EHReflect.Resolution.Tower.upA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tower.upM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tower.upApprox' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.TowerPrice sha256 e5ed719a3370f672186756736edf7e5b458dc7b681e28a1c9c5e5c2f3d2d7647
+'EHReflect.Resolution.Tower.upH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tower.pay128' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.TowerFront sha256 3fc4f945dfb83b3983359476181eeb7349d901eca9f4de69b634e96f686766f7
+'EHReflect.Resolution.Tower.tailPaid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tower.Front.payFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tower.frontExample' depends on axioms: [propext]
+MODULE EHReflect.TowerRoom sha256 906637d565e2102622b8a3a57c07d34024f9aa0841f293d134f4f8e7c814d80b
+'EHReflect.Resolution.Tower.rankLe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tower.downRoom' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.TowerBox sha256 8fe1ed2acfe27983fb63551ab1e04bc8db4cc01fedcec69d10313da591415900
+'EHReflect.Resolution.Tower.Front.box' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.TowerBulk sha256 e17228dd8f77c7e214d3c5c6fe75f4313e2d580bf6c186627bb54ad8921701c8
+'EHReflect.Resolution.Tower.Box.downWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tower.Box.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tower.Box.third' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.TowerMicro sha256 48311c8ee12e9991ec0c73ae2e4b70a87722a59d2cdea5e939fd830b862bcfb7
+'EHReflect.Resolution.Tower.Box.coarseMicro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tower.Box.firstStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.TowerBills sha256 1acaee37f5865cec2441edc26937f18d9dd9a7ad586979186a46c2c9cfb1fe57
+'EHReflect.Resolution.Tower.Box.ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tower.Front.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tower.Front.resolves' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.TowerHeight sha256 a22cab5243ce5e0ae85983b8e960d7249ce0a3fc0346391bd3f56dfe1db84e49
+'EHReflect.Resolution.Tower.resolutionEq' depends on axioms: [propext]
+'EHReflect.Resolution.Tower.levelBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tower.Front.sufficientLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.TowerConclusion sha256 1d9b806cb066b62417a3a7c49540d829b089d569822691aad9459edc17ba736f
+'StandardProblem.towerLevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tower.tower_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tower.tower_claim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tower.tower_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tower.tower_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.TiltLow sha256 9056491c30dbf3d1c8c41cd978ca9674645127c7ad4263de2d4edf001cb9790f
+'EHReflect.Resolution.Tilt.lowCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tilt.Window.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tilt.patchPaid' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.TiltTest sha256 deb4829df1e3ab6b1c6dea375e42e50f685914a52ea34f2c1180973fed22adb7
+'EHReflect.Resolution.Tilt.moment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tilt.estimateBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.TiltSum sha256 3a97d9e207a5a5b7fefd9cab92298cb15f64f2c91114335cef137f5b93709a8c
+'EHReflect.Resolution.Tilt.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.TiltHigh sha256 5f93ed30a625dac595c4d760448ca5c58adb39340f41149f56b130789afe7fdc
+'EHReflect.Resolution.Tilt.high_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tilt.high_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.TiltPrices sha256 9c62929c1d06e9013d8f6f2da49429a3cd4f24ede92010334fe8443eb7c0688f
+'EHReflect.Resolution.Tilt.highNumeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tilt.windowDy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tilt.dyRoom' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.TiltRemainder sha256 23024d1d2e77ccf27e5a5cc556ef0c53972c79c93ddaf15c810841d643695aab
+'EHReflect.Resolution.Tilt.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.TiltPay sha256 c56b5568f5cef1c83455c608505626833d6a74239d71e355b67a721df1e7e606
+'EHReflect.Resolution.Tilt.lowPaid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tilt.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.TiltCert sha256 eb2487a86ca51cfb28d0e3bf33538bdb572dc9c7d6ba27d0f3d35f67cd5778b3
+'EHReflect.Resolution.Tilt.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tilt.Size.refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.TiltConclusion sha256 7595c2372a78340cd4394648cc89e8b5b4f16ca36b884b236434349111b4b9c4
+'EHReflect.Resolution.Tilt.front' does not depend on any axioms
+'EHReflect.Resolution.Tilt.selection' depends on axioms: [propext]
+'EHReflect.Resolution.Tilt.triple_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tilt.triple_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Tilt.triple_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.FlipOpen sha256 746beb0e0381f5cf87e9847c933bd9b7653824784aa0de1cecd42668bc38fafd
+'EHReflect.Arithmetic.Test.flip_index_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Test.ShortTest.flip_open_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.OppositeProduct sha256 c20115df5110591d94552fce3803a04d797b537b2934cf405db3778adb0f77f1
+'EHReflect.Resolution.Opposite.threeProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Opposite.thirdLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.FlipCount sha256 ac3a9a98f0f83a8cb290c8f718bbaee8951fca39423f373cbe44ae37eb4bbff7
+'EHReflect.Arithmetic.Board.ordered_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Mode.flip_count_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.FlipTag sha256 eb5bac6eaec8a9e9031a273251a09e9b9b1ec917f5f8a06c34f12147eb4be17c
+'EHReflect.Arithmetic.Test.ShortTest.flip_index_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.OppositeSplit sha256 0669c529c720752f9bbd2802112708767cedd0971c31e30c5b5ac0ff39a9be27
+'EHReflect.Resolution.Opposite.roughHigh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Opposite.splitThird' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.FlipInflow sha256 29fc53ff33b1621418720e18599857bc0db8ac2df960c8532a2c6a36132f8c96
+'EHReflect.Arithmetic.Test.ShortTest.flip_inflow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Test.ShortTest.flip_discard' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.FlipEstimate sha256 1538f6804869604eb4169827cc931aaeb7c8cd1523cca65c776b89675cf6b319
+'EHReflect.Arithmetic.Test.ShortTest.flip_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Test.flip_upper_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.FlipHead sha256 1a45807cf403bb1b4e1c228ee9ddc2a99dedbfd5de7ec955f744fdfae2816b7a
+'EHReflect.Arithmetic.flip_head_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.FlipRank sha256 5d8874e6c39a1fcb156850987b95ab8a02155aa8df4dff5890d48b186536234c
+'EHReflect.Arithmetic.flip_head_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.flip_rank_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.OppositeRows sha256 d61b41c6cf547356c69f9414f38d4c808b8c9d13743408d1212637a0887c0fdc
+'EHReflect.Resolution.Opposite.otherFromBoards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Opposite.oppositeMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Opposite.frontWide' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.OppositeBill sha256 f91e3c3da665bd070b27b69b442804afd207b5c7649e9a0063472ed7d7e7e6d2
+'EHReflect.Resolution.Opposite.sumThird' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Opposite.payThird' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Opposite.payPlain' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.OppositeSize sha256 8427b7dfebc6509e149eec5ba4ad1a7d7e2b3c9e86ccaa0f30ec33167d83cf26
+'EHReflect.Resolution.Opposite.upPosition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Opposite.sieveAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Opposite.upHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.OppositeBudget sha256 3c1fdffd76b6fe9f05ccfdf40ba261f05ccb2b0621c346a98371a17e59fbf11f
+'EHReflect.Resolution.Opposite.lowPaid' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.OppositePrices sha256 5cab01e3fd3a028c33ad564513302d9fd3288ade92b0718b8959196d18384b3d
+'EHReflect.Resolution.Opposite.upTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Opposite.upBill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Opposite.upPlain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Opposite.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.OppositeCert sha256 eed2392d7fb05d66cce958e36961ff72823a07d23755fe093f863d16224cfd2c
+'EHReflect.Resolution.Opposite.fromGenuine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Opposite.thresholdResult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Opposite.refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Opposite.reached' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.DoubleConclusion sha256 abe9838913545145ed28455910ba401501eb91534fa67ba7e1d01f541437655d
+'EHReflect.Resolution.Opposite.inflatePosition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Opposite.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Opposite.double_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Opposite.double_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Opposite.double_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.GeoBase sha256 41c10d41f1863421cca5d049555e6b0470f99f3e814c344815371e0d78f7b1f7
+'EHReflect.Resolution.Geo.raiseMon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.oneDom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.Dom.byCoord' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.GeoBasic sha256 b14be491bad303efe9a27794112d57a8324b8eca4063ca2ee222c49c2567e098
+'EHReflect.Resolution.Geo.orderCovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.scaleRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.fee' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.GeoCost sha256 b28bf29c9b7d5abbe50d7d6faa2bdc5642f36dba40709c68cbeb993293d6e2c1
+'EHReflect.Resolution.Geo.costPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.Choice.box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.Choice.rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.Choice.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.Choice.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.GeoRetained sha256 a6eabb058b4051cc89c85b37fe4390df4294aba248da5ac0c1546b2a6c990c0e
+'EHReflect.Resolution.Geo.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.GeoSum sha256 bf66705556895b731628d489ef8a04b11bdccc786aafb1504e6e5603f96f2a97
+'EHReflect.Resolution.Geo.Dom.overSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.Dom.compl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.Dom.complPow' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.GeoTensor sha256 b926200556a4b2032e22145305b1c07c4d0cd3b77c71a40c1e4c5dfe44ec0b4d
+'EHReflect.Resolution.Geo.probeCont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.Dom.byGeom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.Dom.byTensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.GeoAtom sha256 cd0076052ecbd411a0ea96fb2fa1163a024fa31691b09115f44e815028eb418d
+'EHReflect.Resolution.Geo.geomLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.probeLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.tensorUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.GeoMoment sha256 35c627e4329701a7c7778631e139957573a75459375d9bda1f2408a091f539e8
+'EHReflect.Resolution.Geo.probeComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.gradeSuffices' depends on axioms: [propext, Quot.sound]
+'EHReflect.Resolution.Geo.evenProbe' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.GeoLog sha256 6d41a477d76a124ef5e209f15954dec12c64ccde37d5cbcf608e9a34b21930a5
+'EHReflect.Resolution.Geo.stripConst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.logCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.tensorCube' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SpeedLower sha256 b62a0a6047a94b1698538861b5c0d86221ca16f7ad65259dba892903bd32d3c8
+'EHReflect.Resolution.Speed.portionPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.geomStrong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.probeStrong' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.GeoIntegral sha256 b43991f75e2465a190154cd9c039a851178f4bb93e4528c81fde7047375da14b
+'EHReflect.Resolution.Geo.tensorSimplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.probeSimplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.scaledMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.GeoPatch sha256 80a5a2c00b00d438adf6949b2271b4f276904441d08a589b7f043dc1fca36b87
+'EHReflect.Resolution.Geo.patchProbe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.patchBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SpeedPatch sha256 2faf9c1e27d8e212e830970ad0733d106ed80698939a83d7afccf0b01f4cb6ea
+'EHReflect.Resolution.Speed.patchProbe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.patchBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.GeoUse sha256 118fc4020801c58ed087ca41074db06386684fff49d0ac827daad62c7edb654c
+'EHReflect.Resolution.Geo.Choice.lowPaid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.Choice.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.Choice.reached' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.GeoConclusion sha256 84ac3e2041c6a496d7e82f2d08d9ed845cffe98fd516e9d8917f5d444a3ede15
+'EHReflect.Resolution.Geo.Choice.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.selection' depends on axioms: [propext]
+'EHReflect.Resolution.Geo.polynomial_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.polynomial_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Geo.polynomial_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SpeedOdd sha256 49046d472e5782cf1ea4c196cddc85a86eb7e0047007f01df5246af2dfff789d
+'EHReflect.Resolution.Speed.oddExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.fineThird' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SpeedTest sha256 4e8b3694178d4b342ec4af22adfa2f26b211d4967c0c719b421e2a5ca68f5f68
+'EHReflect.Resolution.Speed.gain_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.testOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SpeedSum sha256 f991ec7a08c620c7b5b74a633836931f44e3763f94c780ae9129796620cd493a
+'EHReflect.Resolution.Speed.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.fourthSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SpeedFourth sha256 cdf92bf1ed083c37877be784652be1e15385d2e85401eb3aad2c291dea9e8d03
+'EHReflect.Resolution.Speed.sieveCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.fourthUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SpeedSize sha256 d6b4f2fdffc44d055d52679b4e60ec876d6896b22175827ec0b33cac00c1eb6e
+'EHReflect.Resolution.Speed.upPosition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.sieveAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.upHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SpeedSplit sha256 b1f998dfec03d985401d5c72153a9350654d837cf4c2c2fbbfe110cd6b6a3d1b
+'EHReflect.Resolution.Speed.highSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.splitThird' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.sumThird' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SpeedBill sha256 7ea66cb3de82f1ce115511e6d9d6338d3419ea4e8cbb670e8e1839bd07192ff8
+'EHReflect.Resolution.Speed.payThird' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.payPlain' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SpeedPrices sha256 4d216d8f9ca31f466c9ae303e0a010101a2e89eb4964e951ec3b1f87076cad4f
+'EHReflect.Resolution.Speed.upPeak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.upperCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.upFine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.upBill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.upPlain' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SpeedBase sha256 ce6d6695aeee5267315b8da5512bfd996197b1280c5b334cce0b3344dd0b7b0a
+'EHReflect.Resolution.Speed.lengthCovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.Params.fee' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SpeedCost sha256 a86cc7b5617558162104bb679e91f816e47af81cf50e506c7b92c9cda89a82ef
+'EHReflect.Resolution.Speed.Params.box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.Params.rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.Params.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.Params.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SpeedUse sha256 dfc6254947a874f335ffbae20622bdaa220027531a92d2ae9da0d149366fd627
+'EHReflect.Resolution.Speed.Params.lowPaid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.Params.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.Params.reached' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SpeedConclusion sha256 3bce837da72b04db621fa78856ad4dca239bc202fc22557d7e2dc6396b24cd2f
+'EHReflect.Resolution.Speed.inflatePosition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.Params.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.selection' depends on axioms: [propext]
+'EHReflect.Resolution.Speed.fourth_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.fourth_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Speed.fourth_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.MirrorBasic sha256 6343e6fc2be13896c396721331af92acf86c5467789991d53e23abaa04ab6248
+'EHReflect.Resolution.Mirror.symEnds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Mirror.symBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Mirror.symQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Mirror.symOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.MirrorMove sha256 fc6196546da4cea9aad73465bc4bd71b139980388651359c8c495b14aaa1da23
+'EHReflect.Resolution.Mirror.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Mirror.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Mirror.interleave' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.MirrorMain sha256 704971f333592d7ccee711eec2e0a48551c8fd8db7f8c2dec86930da6e0400c7
+'EHReflect.Resolution.Mirror.symSmooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Mirror.symAtZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Mirror.symNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Mirror.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.MirrorPaid sha256 0a31c0bc0541f30a8f43fd8e0964d757463fdfb035bfc0c02d0993fb25c23634
+'EHReflect.Resolution.Mirror.lowPaid' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.MirrorPoint sha256 4735f124f89bc27c99720059e390c284e4015a6e9d8dfec048dcdcfeb0d89ae7
+'EHReflect.Resolution.Mirror.symSingleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Mirror.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.MirrorTranslated sha256 bc9a927ea7c93b33822a429e3f519c61654bc34e3472dd3745de865758c40062
+'EHReflect.Resolution.Mirror.costTranslate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Mirror.translated' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.MirrorCompact sha256 18043129c97c11e0847202d5375b91b320f649cb208e9f14ff5ea95a5aedeabe
+'EHReflect.Resolution.Mirror.retainedBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.MirrorTail sha256 f38efd84e8d69a53530f59542c3e58707b34cadea041b8722e22fb62625e2a27
+'EHReflect.Resolution.Mirror.displacedCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Mirror.allShifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.MirrorShift sha256 1d6d76527a1de2c2b384f0b298b7c4289607df2fef593c463e352c7e6147ca7f
+'EHReflect.Resolution.Mirror.shiftRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Mirror.selectShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Mirror.genuineTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.MirrorRemainder sha256 678690a79eeadd069c78f1bf5143bd204dba20f22bbca25972f1b10a29b02100
+'EHReflect.Resolution.Mirror.high_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Mirror.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Mirror.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.MirrorKeep sha256 3b1749130f9d273ec4b68fbe5b359c5d78441c96c13cbaf04dc88d5cc366ec4e
+'EHReflect.Resolution.Mirror.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Mirror.conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.MirrorActual sha256 296c6cff2c8c14199eebba746e44d32b3ae3d85f5d330188d008ce200adfd4b8
+'EHReflect.Resolution.Mirror.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Mirror.reached' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Mirror.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.MirrorConclusion sha256 fca546d109553f2f9c7ffab4a6f724f6547137c0aa41e0420e9e5da9b1cbe3dc
+'EHReflect.Resolution.Mirror.face' does not depend on any axioms
+'EHReflect.Resolution.Mirror.selection' depends on axioms: [propext]
+'EHReflect.Resolution.Mirror.mirror_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Mirror.mirror_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Mirror.mirror_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SizedRaw sha256 5630118a12469454e9b962d52b6da7650242064a2b1819f077fdf81ccd6f50e2
+'EHReflect.Resolution.SizedLimit.marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SizedGuard sha256 f4d5a7c40056b0f86bf121db74e8ae24a6e72f7b9d1a69c072705f289ac39945
+'EHReflect.Resolution.SizedLimit.paired_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.priced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.shortCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.guardEventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SizedBoost sha256 83f56a478e47e99ef3d3634546aabb73fe0de3b142729c6e3bf7ca7560a6dfe4
+'EHReflect.Resolution.SizedLimit.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SizedHead sha256 ffbb66f6a261068ee997e8309e49182e0dd80d2e09a7b0485d17621c928b3a38
+'EHReflect.Resolution.SizedLimit.head_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.head_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SizedJet sha256 efa55a59ce2938739b72991ed42b22031dd37d8e1cfb1edf51439ce1ec87b6a2
+'EHReflect.Resolution.SizedLimit.twoOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.approxTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SizedPrice sha256 1a12893ae5e0bb5639f806c6a5c5123fed4c165bcdabfcca794a2d891c192641
+'EHReflect.Resolution.SizedLimit.upFee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.pay128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.singletonCharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SizedRetain sha256 b00bd6bc2f45c40d11a5973a24e59eda913e2335c4e354fec9ecb44bb4529ad0
+'EHReflect.Resolution.SizedLimit.retain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SizedIncome sha256 5acba48cb53d3c464de172223231e5ed7ea88b3935bda84c09085810163d2317
+'EHReflect.Resolution.SizedLimit.incomeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SizedRank sha256 14d6ec9cae111cea0bdba5986f1b7f6d236465a1598f80abd9380dd1cd2df0ed
+'EHReflect.Resolution.SizedLimit.head_limit_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.rank_upper_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SizedBand sha256 75d9bc1bafc14b9d2242246285a1bd223dc556eb3cbdd1751451f2645295a1bb
+'EHReflect.Resolution.SizedLimit.income' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SizedOpen sha256 b54c6c552963d04f002ac882c12502e5843c2a56d55dce2493a8a1c224ad5acf
+'EHReflect.Resolution.SizedLimit.switchedRanks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SizedTotal sha256 c4b9efa06ea90e3c74f9c5966b7b4399027833ac58c5927e9d4cbacf5a34b53b
+'EHReflect.Resolution.SizedLimit.pairBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SizedTail sha256 3ad7f9dca281cf1ad8e68692e435026fd9b3c36d1ccc531cb80ed9bdc004e791
+'EHReflect.Resolution.SizedLimit.readyProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.pairEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SizedTailCost sha256 5ba380d62c2489ebd3d87e5dac8568951f26b26d4782dfcf3bc85acdd5f4bdec
+'EHReflect.Resolution.SizedLimit.upCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.upCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.tailPaid' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SizedActual sha256 1d646298e8d6137b20915d8b869f2c5bf82abb7131ac789d2362dd527744c816
+'EHReflect.Resolution.SizedLimit.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.reached' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.SizedConclusion sha256 6531d03b03610c4b3aad2376b342f68ba6143464e8e0b416319b347ec0687192
+'EHReflect.Resolution.SizedLimit.face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.selection' depends on axioms: [propext]
+'EHReflect.Resolution.SizedLimit.uniform_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.uniform_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.SizedLimit.uniform_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.FifthMean sha256 49a02dae0ead5cac56896763b933e1646ee5ce2f41e5a444dd5a5f003bcadc05
+'EHReflect.Resolution.Fifth.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Fifth.rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Fifth.point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Fifth.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.FifthIntegral sha256 db452095d1eda587d67b5a44616b325cc07d324fef7d7b942ba4fe46e67ee238
+'EHReflect.Resolution.Fifth.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.FifthProjection sha256 fe38b0df0b269ab8755283260e3af60a9853a3c7fd88a00e95fe6da0c1abeac9
+'EHReflect.Resolution.Fifth.firstBudget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Fifth.massBudget_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.FifthDyadic sha256 75dbda81f0f02cf378b9a7c7051fcdf007c022edaec953785c5a6f6537d8d085
+'EHReflect.Resolution.Fifth.room' depends on axioms: [propext, Quot.sound]
+'EHReflect.Resolution.Fifth.bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Fifth.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.FifthSum sha256 67b42bd53c70e7e8d8b286cb4cf50916fe97857680f79b68b6b2f00a15f26bee
+'EHReflect.Resolution.Fifth.singleton_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Fifth.bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.FifthTail sha256 74f942924b644c44f022f1ac9209359ec22f2c172df2a9dfe248b9af5656a207
+'EHReflect.Resolution.Fifth.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.FifthCompact sha256 19c3f7eaebd58de3939dc85bb3a3c5e2ee5663773fbd2b010c5558489127a384
+'EHReflect.Resolution.Fifth.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.FifthPrice sha256 1835750832f33747e4806afd122901cabe63e5d845f553dcf2fe9b873f6ac90a
+'EHReflect.Resolution.Fifth.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Fifth.rateBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Fifth.payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.FifthConflict sha256 f47f3fdb556eb42a9dde4a38d60c4a4e43e5b2438c0545c801e80eb74ecc14a2
+'EHReflect.Resolution.Fifth.conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.FifthActual sha256 641ddc01cbdad3e2668b19d00fb690af01aeaa09e6f53d3ebb56cb51c19267e2
+'EHReflect.Resolution.Fifth.actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Fifth.reached' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Fifth.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect.FifthConclusion sha256 895bcadb1d643119f8a908ca1274f987ca6f5fb5441f1680e3b7c6be79a9ee3f
+'EHReflect.Resolution.Fifth.face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Fifth.selection' depends on axioms: [propext]
+'EHReflect.Resolution.Fifth.singleton_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Fifth.singleton_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Resolution.Fifth.singleton_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE EHReflect sha256 d6b486aa83fdd9edb508c880d963d3e97bf38c04937385de0f56eb0e186c2c5a
+Kernel declarations checked = 5775
+Theorems checked separately = 4213
+Theorem dependencies = [propext, Quot.sound, Classical.choice]
+Compiler-generated unsafe roots excluded = 857
+Kernel dependencies = [Quot.sound, propext, Classical.choice]
+AUDIT PASS
+PARTIAL auxiliary, outside all proof dependencies EHReflect.cube._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Arithmetic.Pack.forwardCost._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.inversePrice._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.SmoothCost._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.Jet._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.powerPrice._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.Tower.invExp._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.diff._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Limit.walk._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.least._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Moments.hereditary._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.fourthRun._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Arithmetic.words._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.atomPrice._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.fork._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.skipAt._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.greatest._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Moments.mon._unsafe_rec
+COMPILER ROOTS PASS
+Current checked modules: 461
+Project modules = 461, unique safe declarations = 5757, excluded compiler roots = 875
+EHReflect.prime_disjunction closure = 44883, project ancestors including theorem = 3331
+Total closure = 47614, axioms = #[propext, Quot.sound, Classical.choice]
+Destination = empty trust-zero kernel environment
+Rechecking 47614 declarations
+Total constants in rebuilt kernel = 48198
+Rechecked EHReflect.prime_disjunction axioms = #[propext, Quot.sound, Classical.choice]
+REPLAY PASS
+Graph nodes 47614 edges 1252814 project 5757
+TARGET EHReflect.prime_disjunction closure 44883 project 3331 project_modules 295
+TARGET EHReflect.explicit_prime_disjunction closure 44902 project 3349 project_modules 297
+TARGET EHReflect.explicit_central_pair closure 44891 project 3338 project_modules 296
+TARGET EHReflect.mangoldt_prime_disjunction closure 45162 project 3429 project_modules 303
+TARGET EHReflect.mangoldt_central_pair closure 45151 project 3418 project_modules 303
+TARGET EHReflect.ordinary_iff_mangoldt closure 36316 project 153 project_modules 14
+TARGET StandardProblem.theta_gap_or_sums closure 44906 project 3353 project_modules 299
+TARGET StandardProblem.psi_gap_or_sums closure 45166 project 3433 project_modules 305
+TARGET StandardProblem.theta_central closure 44895 project 3342 project_modules 298
+TARGET StandardProblem.psi_central closure 45155 project 3422 project_modules 305
+TARGET StandardProblem.equivalence closure 36320 project 157 project_modules 16
+TARGET EHReflect.Resolution.fixed_resolution closure 41153 project 1571 project_modules 132
+TARGET EHReflect.Resolution.refutation closure 41857 project 1799 project_modules 162
+TARGET EHReflect.Resolution.from_boards closure 41460 project 2158 project_modules 217
+TARGET EHReflect.Resolution.eventually_of_refutes closure 41464 project 2162 project_modules 219
+TARGET EHReflect.Resolution.result_at_index closure 44973 project 3421 project_modules 302
+TARGET EHReflect.Resolution.fixed_result closure 45252 project 3519 project_modules 310
+TARGET EHReflect.Resolution.fixed_theta closure 44986 project 3433 project_modules 304
+TARGET EHReflect.Resolution.fixed_psi closure 45249 project 3516 project_modules 310
+TARGET EHReflect.Resolution.RanksBudget.pay closure 39461 project 1079 project_modules 106
+TARGET EHReflect.Resolution.Certificate.refutes closure 41139 project 1559 project_modules 136
+TARGET EHReflect.Resolution.explicit_ranks closure 10546 project 78 project_modules 13
+TARGET EHReflect.Resolution.formula_refutes closure 41222 project 1614 project_modules 139
+TARGET EHReflect.Resolution.explicit_refutation closure 41426 project 1742 project_modules 153
+TARGET EHReflect.Resolution.thresholdAt_result closure 41757 project 2268 project_modules 229
+TARGET EHReflect.Resolution.calculated_result closure 45491 project 3683 project_modules 329
+TARGET EHReflect.Resolution.calculated_theta closure 45492 project 3684 project_modules 329
+TARGET EHReflect.Resolution.calculated_psi closure 45492 project 3684 project_modules 329
+TARGET EHReflect.Resolution.calculated_formula closure 5423 project 126 project_modules 27
+TARGET EHReflect.Resolution.Tower.Front.certificate closure 36238 project 636 project_modules 60
+TARGET EHReflect.Resolution.Tower.Front.resolves closure 45642 project 3828 project_modules 337
+TARGET EHReflect.Resolution.Tower.Front.sufficientLevel closure 45662 project 3848 project_modules 338
+TARGET EHReflect.Resolution.Tower.tower_result closure 45666 project 3852 project_modules 340
+TARGET EHReflect.Resolution.Tower.tower_claim closure 45668 project 3854 project_modules 340
+TARGET EHReflect.Resolution.Tower.tower_theta closure 45667 project 3853 project_modules 340
+TARGET EHReflect.Resolution.Tower.tower_psi closure 45667 project 3853 project_modules 340
+TARGET EHReflect.Resolution.Tilt.exponential closure 35669 project 252 project_modules 33
+TARGET EHReflect.Resolution.Tilt.retained closure 35853 project 408 project_modules 61
+TARGET EHReflect.Resolution.Tilt.obstruction closure 39276 project 1056 project_modules 112
+TARGET EHReflect.Resolution.Tilt.Size.refutation closure 41596 project 1920 project_modules 169
+TARGET EHReflect.Resolution.Tilt.Size.level closure 45673 project 3860 project_modules 346
+TARGET EHReflect.Resolution.Tilt.Size.sufficient closure 45685 project 3871 project_modules 347
+TARGET EHReflect.Resolution.Tilt.triple_result closure 45689 project 3875 project_modules 348
+TARGET EHReflect.Resolution.Tilt.triple_theta closure 45690 project 3876 project_modules 348
+TARGET EHReflect.Resolution.Tilt.triple_psi closure 45690 project 3876 project_modules 348
+TARGET EHReflect.Arithmetic.flip_rank_upper closure 39614 project 1498 project_modules 150
+TARGET EHReflect.Resolution.Opposite.otherFromBoards closure 39688 project 1572 project_modules 166
+TARGET EHReflect.Resolution.Opposite.oppositeMoment closure 35747 project 327 project_modules 53
+TARGET EHReflect.Resolution.Opposite.payThird closure 38671 project 873 project_modules 91
+TARGET EHReflect.Resolution.Opposite.payPlain closure 38703 project 897 project_modules 93
+TARGET EHReflect.Resolution.Opposite.budget closure 10802 project 166 project_modules 27
+TARGET EHReflect.Resolution.Opposite.lowPaid closure 39631 project 1175 project_modules 118
+TARGET EHReflect.Resolution.Opposite.fromGenuine closure 41640 project 2270 project_modules 232
+TARGET EHReflect.Resolution.Opposite.thresholdResult closure 41933 project 2376 project_modules 242
+TARGET EHReflect.Resolution.Opposite.refutation closure 41614 project 1930 project_modules 175
+TARGET EHReflect.Resolution.Opposite.reached closure 45725 project 3910 project_modules 356
+TARGET EHReflect.Resolution.Opposite.sufficient closure 45734 project 3918 project_modules 358
+TARGET EHReflect.Resolution.Opposite.double_result closure 45738 project 3922 project_modules 360
+TARGET EHReflect.Resolution.Opposite.double_theta closure 45739 project 3923 project_modules 360
+TARGET EHReflect.Resolution.Opposite.double_psi closure 45739 project 3923 project_modules 360
+TARGET EHReflect.Resolution.Geo.probeComparison closure 30813 project 284 project_modules 27
+TARGET EHReflect.Resolution.Geo.scaledMass closure 35408 project 113 project_modules 15
+TARGET EHReflect.Resolution.Geo.evenProbe closure 37881 project 755 project_modules 75
+TARGET EHReflect.Resolution.Geo.patchBound closure 35479 project 162 project_modules 22
+TARGET EHReflect.Resolution.Geo.fee closure 10427 project 49 project_modules 5
+TARGET EHReflect.Resolution.Geo.Choice.rank closure 10945 project 158 project_modules 26
+TARGET EHReflect.Resolution.Geo.retained closure 35847 project 402 project_modules 62
+TARGET EHReflect.Resolution.Geo.obstruction closure 39270 project 1050 project_modules 112
+TARGET EHReflect.Resolution.Geo.Choice.lowPaid closure 39997 project 1450 project_modules 148
+TARGET EHReflect.Resolution.Geo.Choice.impossible closure 41704 project 2007 project_modules 186
+TARGET EHReflect.Resolution.Geo.Choice.reached closure 45813 project 3987 project_modules 367
+TARGET EHReflect.Resolution.Geo.Choice.sufficient closure 45821 project 3995 project_modules 370
+TARGET EHReflect.Resolution.Geo.polynomial_result closure 45825 project 3999 project_modules 372
+TARGET EHReflect.Resolution.Geo.polynomial_theta closure 45826 project 4000 project_modules 372
+TARGET EHReflect.Resolution.Geo.polynomial_psi closure 45826 project 4000 project_modules 372
+TARGET EHReflect.Resolution.Speed.oddExact closure 36489 project 450 project_modules 35
+TARGET EHReflect.Resolution.Speed.fineThird closure 36557 project 506 project_modules 48
+TARGET EHReflect.Resolution.Speed.fourthUpper closure 37071 project 480 project_modules 67
+TARGET EHReflect.Resolution.Speed.sumThird closure 12674 project 65 project_modules 16
+TARGET EHReflect.Resolution.Speed.payPlain closure 39925 project 1033 project_modules 107
+TARGET EHReflect.Resolution.Speed.upPlain closure 10479 project 143 project_modules 28
+TARGET EHReflect.Resolution.Speed.probeStrong closure 10620 project 14 project_modules 5
+TARGET EHReflect.Resolution.Speed.patchBound closure 35481 project 166 project_modules 23
+TARGET EHReflect.Resolution.Speed.Params.fee closure 10440 project 62 project_modules 6
+TARGET EHReflect.Resolution.Speed.Params.transfer closure 11055 project 214 project_modules 35
+TARGET EHReflect.Resolution.Speed.Params.lowPaid closure 41140 project 1609 project_modules 165
+TARGET EHReflect.Resolution.Speed.Params.impossible closure 41756 project 2059 project_modules 196
+TARGET EHReflect.Resolution.Speed.Params.reached closure 45864 project 4038 project_modules 377
+TARGET EHReflect.Resolution.Speed.Params.sufficient closure 45872 project 4046 project_modules 379
+TARGET EHReflect.Resolution.Speed.fourth_result closure 45876 project 4050 project_modules 381
+TARGET EHReflect.Resolution.Speed.fourth_theta closure 45877 project 4051 project_modules 381
+TARGET EHReflect.Resolution.Speed.fourth_psi closure 45877 project 4051 project_modules 381
+TARGET EHReflect.Resolution.Mirror.symOdd closure 11639 project 32 project_modules 7
+TARGET EHReflect.Resolution.Mirror.signed closure 39586 project 1249 project_modules 127
+TARGET EHReflect.Resolution.Mirror.move closure 31197 project 11 project_modules 5
+TARGET EHReflect.Resolution.Mirror.interleave closure 29643 project 11 project_modules 6
+TARGET EHReflect.Resolution.Mirror.compare closure 31257 project 50 project_modules 10
+TARGET EHReflect.Resolution.Mirror.translated closure 24515 project 42 project_modules 7
+TARGET EHReflect.Resolution.Mirror.displacedCount closure 14819 project 244 project_modules 38
+TARGET EHReflect.Resolution.Mirror.allShifts closure 39990 project 1560 project_modules 162
+TARGET EHReflect.Resolution.Mirror.shiftRow closure 31323 project 81 project_modules 19
+TARGET EHReflect.Resolution.Mirror.genuineTail closure 40164 project 1602 project_modules 170
+TARGET EHReflect.Resolution.Mirror.retainedBound closure 38691 project 611 project_modules 58
+TARGET EHReflect.Resolution.Mirror.lowPaid closure 41130 project 1599 project_modules 164
+TARGET EHReflect.Resolution.Mirror.keep closure 35862 project 416 project_modules 66
+TARGET EHReflect.Resolution.Mirror.conflict closure 39212 project 995 project_modules 113
+TARGET EHReflect.Resolution.Mirror.actual closure 45597 project 3953 project_modules 376
+TARGET EHReflect.Resolution.Mirror.reached closure 45886 project 4059 project_modules 386
+TARGET EHReflect.Resolution.Mirror.sufficient closure 45894 project 4067 project_modules 388
+TARGET EHReflect.Resolution.Mirror.mirror_result closure 45898 project 4071 project_modules 390
+TARGET EHReflect.Resolution.Mirror.mirror_theta closure 45899 project 4072 project_modules 390
+TARGET EHReflect.Resolution.Mirror.mirror_psi closure 45899 project 4072 project_modules 390
+TARGET EHReflect.Resolution.SizedLimit.marked closure 35744 project 112 project_modules 14
+TARGET EHReflect.Resolution.SizedLimit.square closure 35815 project 144 project_modules 18
+TARGET EHReflect.Resolution.SizedLimit.paired_bound closure 35830 project 159 project_modules 21
+TARGET EHReflect.Resolution.SizedLimit.guardEventually closure 36128 project 244 project_modules 32
+TARGET EHReflect.Resolution.SizedLimit.rank_upper_at_level closure 39614 project 1498 project_modules 147
+TARGET EHReflect.Resolution.SizedLimit.projection closure 40320 project 1835 project_modules 190
+TARGET EHReflect.Resolution.SizedLimit.approxTwo closure 24740 project 141 project_modules 15
+TARGET EHReflect.Resolution.SizedLimit.income closure 38168 project 1132 project_modules 127
+TARGET EHReflect.Resolution.SizedLimit.total closure 38280 project 1236 project_modules 138
+TARGET EHReflect.Resolution.SizedLimit.pairEstimate closure 40071 project 1634 project_modules 174
+TARGET EHReflect.Resolution.SizedLimit.tailPaid closure 10432 project 61 project_modules 11
+TARGET EHReflect.Resolution.SizedLimit.singletonCharge closure 13531 project 86 project_modules 14
+TARGET EHReflect.Resolution.SizedLimit.conflict closure 39143 project 929 project_modules 108
+TARGET EHReflect.Resolution.SizedLimit.actual closure 45630 project 3986 project_modules 385
+TARGET EHReflect.Resolution.SizedLimit.reached closure 45919 project 4092 project_modules 395
+TARGET EHReflect.Resolution.SizedLimit.sufficient closure 45927 project 4100 project_modules 397
+TARGET EHReflect.Resolution.SizedLimit.uniform_result closure 45955 project 4128 project_modules 402
+TARGET EHReflect.Resolution.SizedLimit.uniform_theta closure 45956 project 4129 project_modules 402
+TARGET EHReflect.Resolution.SizedLimit.uniform_psi closure 45956 project 4129 project_modules 402
+TARGET EHReflect.Resolution.Fifth.mean closure 14324 project 1 project_modules 1
+TARGET EHReflect.Resolution.Fifth.rank closure 10467 project 5 project_modules 2
+TARGET EHReflect.Resolution.Fifth.point closure 10509 project 12 project_modules 2
+TARGET EHReflect.Resolution.Fifth.interpolate closure 21565 project 19 project_modules 4
+TARGET EHReflect.Resolution.Fifth.firstBudget_bound closure 35620 project 282 project_modules 29
+TARGET EHReflect.Resolution.Fifth.massBudget_bound closure 35457 project 199 project_modules 21
+TARGET EHReflect.Resolution.Fifth.room closure 1352 project 2 project_modules 1
+TARGET EHReflect.Resolution.Fifth.bill closure 13413 project 12 project_modules 4
+TARGET EHReflect.Resolution.Fifth.block closure 35808 project 402 project_modules 37
+TARGET EHReflect.Resolution.Fifth.bands closure 35967 project 412 project_modules 38
+TARGET EHReflect.Resolution.Fifth.paid closure 37164 project 470 project_modules 43
+TARGET EHReflect.Resolution.Fifth.payment closure 13477 project 38 project_modules 5
+TARGET EHReflect.Resolution.Fifth.upper closure 38687 project 607 project_modules 62
+TARGET EHReflect.Resolution.Fifth.conflict closure 39158 project 944 project_modules 114
+TARGET EHReflect.Resolution.Fifth.actual closure 45639 project 4001 project_modules 391
+TARGET EHReflect.Resolution.Fifth.reached closure 45928 project 4107 project_modules 401
+TARGET EHReflect.Resolution.Fifth.sufficient closure 45936 project 4115 project_modules 403
+TARGET EHReflect.Resolution.Fifth.singleton_result closure 45952 project 4131 project_modules 407
+TARGET EHReflect.Resolution.Fifth.singleton_theta closure 45953 project 4132 project_modules 407
+TARGET EHReflect.Resolution.Fifth.singleton_psi closure 45953 project 4132 project_modules 407
+Explicit index checked 5371 nodes, no Nat.find outside Real.instFloorRing
+Tower checked 4545 nodes and one standalone project definition
+tripleLevel checked 4545 nodes and one standalone project definition
+doubleLevel checked 4545 nodes and one standalone project definition
+polynomialLevel checked 4545 nodes and one standalone project definition
+fourthLevel checked 4545 nodes and one standalone project definition
+mirrorLevel checked 4545 nodes and one standalone project definition
+uniformLevel checked 4545 nodes and one standalone project definition
+singletonLevel checked 4545 nodes and one standalone project definition
+Graph axioms Classical.choice, Quot.sound, propext
+Graph sha256 4f35f546678d1267763544027e121bbd48defa6e644e33f2e8a24a127b2778a7
+GRAPH PASS
+VERIFICATION PASS
