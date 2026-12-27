@@ -1,0 +1,77 @@
+'StandardProblem.gap2_497_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+ 
+Kernel declarations checked = 28928
+Theorems checked separately = 24434
+Theorem dependencies = [propext, Quot.sound, Classical.choice]
+Compiler-generated unsafe roots excluded = 114016
+Kernel dependencies = [propext, Quot.sound, Classical.choice]
+AUDIT PASS
+ 
+PARTIAL auxiliary, outside all proof dependencies EHReflect.cube._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Grid.poly._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.K497.blockLen._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Arithmetic.Pack.forwardCost._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.K497.intPoly._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.inversePrice._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.ABudget.rationalRun._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.SmoothCost._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.Jet._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.ABudget.Interval.results._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.Leibniz.D._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.Radius.eraseOne._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Grid.counts._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.Leibniz.row._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.K497.subList._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.powerPrice._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.Tower.invExp._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.diff._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Grid.correctionPrice._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.K497.sumNR._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Grid.fd._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.K497.corrFn._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Grid.coeffs._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.K497.weightedList._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Fractional.seq._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.K497.atomList._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.K497.blockRow._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Moments.Cuts.pos._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.K497.blockBill._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.K497.atomPoly._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Limit.walk._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.Leibniz.tail._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.K497.hornerLoHi._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Grid.cascade._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.Radius.reciprocal._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Grid.restN._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.least._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Grid.correctionTriangle._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.K497.hornerR._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Moments.hereditary._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.K497.vecList._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.fourthRun._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.Radius.slot._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Arithmetic.words._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.atomPrice._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.ABudget.Interval.checks._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.fork._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.skipAt._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.K497.blocksOK._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.greatest._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Moments.mon._unsafe_rec
+PARTIAL auxiliary, outside all proof dependencies EHReflect.Resolution.K497.fallRatio._unsafe_rec
+COMPILER ROOTS PASS
+ 
+Project modules = 1559, unique safe declarations = 28876, excluded compiler roots = 114068
+StandardProblem.gap2_497_both closure = 60949, project ancestors including theorem = 18873
+Total closure = 72014, axioms = #[propext, Quot.sound, Classical.choice]
+Destination = empty trust-zero kernel environment
+Rechecking 72014 declarations
+Total constants in rebuilt kernel = 72603
+Rechecked StandardProblem.gap2_497_both axioms = #[propext, Quot.sound, Classical.choice]
+REPLAY PASS
+ 
+Graph nodes 72014 project 28876 target closure 60949 project ancestors 18873
+Graph SHA256 53b0d157533e32a2992fce9132f61ac190cdb320f4eb7e5b3c962bda362afb10
+GRAPH PASS
+ 
+K497 H2 INDEPENDENT EMPTY TRUST-ZERO REPLAY PASS

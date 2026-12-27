@@ -1,0 +1,22 @@
+K497 h2 independent verification result
+Pinned Lean 4.19.0; mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b.
+Source closure: 1559 project modules (including root), 1101 prior independently verified h2 modules, 457 fresh proof modules plus root. The extra pre-bill internal wrapper was excluded from portable closure.
+Kernel declarations checked = 28928
+Theorems checked separately = 24434
+Theorem dependencies = [propext, Quot.sound, Classical.choice]
+AUDIT PASS
+COMPILER ROOTS PASS
+Project modules = 1559, unique safe declarations = 28876
+StandardProblem.gap2_497_both closure = 60949, project ancestors including theorem = 18873
+Total closure = 72014, axioms = [propext, Quot.sound, Classical.choice]
+Destination = empty trust-zero kernel environment
+Rechecking 72014 declarations
+Total constants in rebuilt kernel = 72603
+Rechecked StandardProblem.gap2_497_both axioms = [propext, Quot.sound, Classical.choice]
+REPLAY PASS
+Graph nodes 72014 project 28876 target closure 60949 project ancestors 18873
+Graph SHA256 53b0d157533e32a2992fce9132f61ac190cdb320f4eb7e5b3c962bda362afb10
+GRAPH PASS
+K497 H2 INDEPENDENT EMPTY TRUST-ZERO REPLAY PASS
+Full audit log SHA256 4cd2189b8c07c63073e2cdfb87cf04751a7d8740206332b6870682ec3d399b32
+Source manifest SHA256 51e7a5f17ebab8f8dc5506484d26f05ca1e27d44a09a6218532aa44c8ce7b80d

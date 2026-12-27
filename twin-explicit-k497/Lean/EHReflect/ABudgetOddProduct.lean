@@ -1,0 +1,28 @@
+import EHReflect.ABudgetOdd
+import EHReflect.ABudgetProductExact
+noncomputable section
+namespace EHReflect.Resolution.ABudget
+open Filter Topology MeasureTheory Short Finset Set Tower
+open scoped ContDiff
+open Path Moments Moments.Completion Opposite
+
+variable {β : Type*} {u : Ultrafilter ℕ} {T : Tables β} {r : Rates} {s : Bool}
+    {p : ℕ} {c : Parts → ℝ}
+
+theorem fineThirdExactProduct (hp : 2 ≤ (2:ℕ)^p) (hc : FrontData u T r s (2^p) c) :
+    productMass c 2 ≤ oddCharge p * (exactOddCost r.A * width (2^p)) := by
+  obtain ⟨h₁,h₂⟩ := forwardSharper hp r.nn hc.done
+  have hl : 0 < (ones 3).length := by simp
+  have ho : Odd (ones 3).length := by simp [show Odd 3 from ⟨1,rfl⟩]
+  have he := Balanced.moments (signed_all hc.done.basic _) (signed_sym hc.done.symm _)
+    (width_pos hp) (forwardBudget_nn r.nn) h₁ h₂ (fullWidthExact p) hl (ones_pos 3)
+  rw [← odd_moment hc.done.basic _ hl ho,hc.missing,sub_zero,ones_grade,productMass_exact,
+    abs_mul,abs_of_pos (by norm_num : (0:ℝ)<120)] at he
+  apply (le_abs_self _).trans
+  unfold Balanced.cap at he
+  unfold oddCharge exactOddCost
+  push_cast at he ⊢
+  norm_num at he ⊢
+  linarith only [he]
+#print axioms fineThirdExactProduct
+end EHReflect.Resolution.ABudget
