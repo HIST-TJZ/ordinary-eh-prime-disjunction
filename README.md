@@ -20,7 +20,15 @@ This is a global inclusive disjunction, not a proof of either branch separately,
 - [双侧完整核验压缩包 / Two-sided verification archive](EH-TwinOrBothSides-verified-source.zip)
 - 324 modules, 46145 declarations independently replayed in an empty trust-zero kernel, dependency graph audited, standard axioms only.
 
-## Latest research candidate: K = 16 (exact finite ledger; not a completed Lean proof)
+## Latest research candidate: K = 9 (exact finite ledger; not a completed Lean proof)
+
+This timestamped research candidate targets the same gap-2 / nearby-Goldbach inclusive disjunction under ordinary EH at fixed `511/512 <= theta < 1`. The outer cost ratio is 0.9194347418937768 with positive margin 0.08056525810622318; local expense 2.5188406514442248 is strictly below 2.8886901184618092. All 73 finite guards and six evidence hashes passed; seven JSON outputs were independently clean-replayed. One local algebraic Lean theorem was independently kernel-replayed. The actual analytic transfer and complete Lean verification of the EH implication are **not finished**. This is not an unconditional result or a proof of either branch individually.
+
+- [K9 draft, scope, exact ledger and open obligations](drafts/k9/README.md)
+- [Reproducible offline finite certificate](drafts/k9/replay.sh)
+- [Local algebraic Lean component](drafts/k9/lean/Adjacent.lean)
+
+## Earlier research candidate: K = 16 (exact finite ledger; not a completed Lean proof)
 
 This timestamped research candidate targets the same gap-2 / nearby-Goldbach disjunction under ordinary EH at fixed `1 - 2^(-16) <= theta < 1`. The exported ledger has outer ratio 0.834151293459309, positive margin 0.165848706540691, local ratio 0.5194654620571776, and 51 recorded finite guard flags. The actual analytic transfer, complete Lean formalization and independent kernel replay are **not finished**. This is not a proof of either branch or an unconditional result.
 
