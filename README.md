@@ -20,7 +20,13 @@ This is a global inclusive disjunction, not a proof of either branch separately,
 - [双侧完整核验压缩包 / Two-sided verification archive](EH-TwinOrBothSides-verified-source.zip)
 - 324 modules, 46145 declarations independently replayed in an empty trust-zero kernel, dependency graph audited, standard axioms only.
 
-## Strongest independently verified fixed-level ordinary EH: K = 497
+## Latest research candidate: K = 32 (exact finite ledger; not a completed Lean proof)
+
+This timestamped draft targets the same gap-2 / nearby-Goldbach disjunction under ordinary EH at a fixed exponent `1 - 2^(-32) <= theta < 1`. The recorded exact rational budget ratio is 0.7556234246585207 < 1, with positive margin 0.2443765753414793 and 64 recorded guards satisfied. The analytic transfer and complete independent kernel replay are **not finished**. The strongest independently verified fixed-level theorem is still K = 497 below.
+
+- [K32 candidate, exact numerical ledger, reproducibility and limitations](drafts/k32/README.md)
+- [Finite arithmetic verification script](drafts/k32/verify_ledger.py)
+\r\n## Strongest independently verified fixed-level ordinary EH: K = 497
 
 The gap-2 result is independently kernel-replayed under the single ordinary EH condition `1 - 2^(-497) <= theta < 1` (log-prime or von Mangoldt). The inclusive alternatives are the same as above: infinitely many exact gap-2 prime pairs, or both two-sided alternatives for all sufficiently large multiples of 6 plus distance-at-most-2 near-Goldbach for all sufficiently large even integers. The theorem does not establish both branches or unconditional results.
 
