@@ -20,7 +20,14 @@ This is a global inclusive disjunction, not a proof of either branch separately,
 - [双侧完整核验压缩包 / Two-sided verification archive](EH-TwinOrBothSides-verified-source.zip)
 - 324 modules, 46145 declarations independently replayed in an empty trust-zero kernel, dependency graph audited, standard axioms only.
 
-## Latest research candidate: K = 32 (exact finite ledger; not a completed Lean proof)
+## Latest research candidate: K = 16 (exact finite ledger; not a completed Lean proof)
+
+This timestamped research candidate targets the same gap-2 / nearby-Goldbach disjunction under ordinary EH at fixed `1 - 2^(-16) <= theta < 1`. The exported ledger has outer ratio 0.834151293459309, positive margin 0.165848706540691, local ratio 0.5194654620571776, and 51 recorded finite guard flags. The actual analytic transfer, complete Lean formalization and independent kernel replay are **not finished**. This is not a proof of either branch or an unconditional result.
+
+- [K16 draft, paper notes, exact ledger and limitations](drafts/k16/README.md)
+- [Independent finite ledger verification script](drafts/k16/verify_ledger.py)
+
+## Earlier research candidate: K = 32 (exact finite ledger; not a completed Lean proof)
 
 This timestamped draft targets the same gap-2 / nearby-Goldbach disjunction under ordinary EH at a fixed exponent `1 - 2^(-32) <= theta < 1`. The recorded exact rational budget ratio is 0.7556234246585207 < 1, with positive margin 0.2443765753414793 and 64 recorded guards satisfied. The analytic transfer and complete independent kernel replay are **not finished**. The strongest independently verified fixed-level theorem is still K = 497 below.
 
