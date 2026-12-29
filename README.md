@@ -20,6 +20,14 @@ This is a global inclusive disjunction, not a proof of either branch separately,
 - [双侧完整核验压缩包 / Two-sided verification archive](EH-TwinOrBothSides-verified-source.zip)
 - 324 modules, 46145 declarations independently replayed in an empty trust-zero kernel, dependency graph audited, standard axioms only.
 
+## 双向扭曲条件强化 / Both conclusions under two additional twists
+
+**Additional conditional corollary (2026-12-29; literature-level deduction, not a new Lean verification).** For any fixed 0 < ε < 1, ordinary EH at the single level θ = 1 − ε/2 together with both reflected Möbius-twisted EH for Λ(n)μ(N−n) and shifted Möbius-twisted EH for Λ(n)μ(n+2), each at level ε with the original endpoint uniformity, implies **infinitely many twin prime pairs AND exact Goldbach for every sufficiently large even integer**. A common intermediate cutoff 1 − 3ε/4 leaves strict margins on both sides. This uses Huang–Li and Murty–Vatwani, not the original disjunction; the extra twists are not proved here. Full ordinary EH is unnecessary under these additional hypotheses. The existing ordinary-EH-only Lean records are unchanged.
+
+中文：添加两个方向的微扭曲分布条件后，孪生素数与充分大的精确哥德巴赫可同时成立；原来仅需要普通 EH 的二选一证明不受影响。
+
+* [Statement, proof reduction, and references / 条件、推导与原文](twisted-dual-conditional/README.md)
+
 ## Latest research candidate: K = 8 (exact finite ledger and local Lean replay; not a completed proof)
 
 This timestamped candidate targets the same inclusive gap-2 / nearby-Goldbach disjunction under ordinary EH at fixed 255/256 <= theta < 1. The finite ledger has cost ratio 0.96109761012 and strict directed rational margin 0.018598924235; 36 global and 512 local checks passed. A local ordinary-EH residue-sieve-square transport theorem was independently replayed (18 modules, 249 theorem roots, 37,800 dependencies in an empty trust-zero kernel; standard axioms only). **The full analytic transfer and complete K8 Lean proof are not established. The strongest independently verified fixed-level theorem remains K497.**
