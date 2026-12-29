@@ -1,0 +1,28 @@
+{
+  "status": "Independent empty trust-zero kernel replay PASS, graph PASS",
+  "root": "EHReflect.Arithmetic.Frozen91.fixed_gap2_91",
+  "second_root": "EHReflect.Arithmetic.Frozen91.eventual_not_bad91",
+  "project_modules": 1300,
+  "project_safe_declarations": 17174,
+  "project_unsafe_partial_roots_excluded": 98457,
+  "complete_safe_root_union_closure": 68996,
+  "rebuilt_kernel_constant_count": 69629,
+  "fixed_root_closure": 60501,
+  "eventual_root_closure": 60207,
+  "fixed_root_project_ancestors": 9759,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "source_manifest_sha256": "12d5133ecd44ebfba711e888cf19923270e3c3fb71616c402a93f19a5cf3a138",
+  "graph_sha256": "1eac445cb0b51fc7e3d6045549560d702a9e8018b3dacc949ea4ac722249ff96",
+  "replay_log_sha256": "ef70749fb71c359f43e36c782f65a55a4e358e32c8c49201224b4216682f0303",
+  "graph_log_sha256": "713db82384014e35428140e4261c803632552cd5fd21870c52b9c14b7470e09e",
+  "checker_sha256": "b21f12102dfb84790d4f8e75d8b45037ad429138f34adac37b133e7760f87576",
+  "graph_checker_sha256": "3307ad6ccf94e04b915ea957a551dff86f2959cf62d43a6d4a1568aee335ebfc",
+  "statement_log_sha256": "61f3b6974b9dc17028056a94568f67e748c16cd8b8eb75a5075ee1c3e9cb4a3b",
+  "certificate_note": "The exact source Lean files are the proof certificate; historical receipts contain source/object hashes. The input environment reads terms, but no project or external library is imported into the destination. Trusted base: Lean 4.19.0 kernel, standard quotient/inductive machinery, three listed axioms and correctness of replay checker. No unconditional mathematical claim.",
+  "portable_preflight_log_sha256": "3eef8f069b95dcb215227b46a698dc6a747f80ad0e43401e0aeeb7bc57ad4d3c",
+  "portable_launcher_sha256": "589e95c0b6bdeee2f7a4ce95f59ec44a8a4160450d39ad3ae179b58526807f4e"
+}

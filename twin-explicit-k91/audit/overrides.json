@@ -1,0 +1,92 @@
+{
+  "EHReflect.GapTwoK91Logic": {
+    "original_sha256": "001e6de30484cf5845dce51e7107695550204244e9ae0ba496ded79fadd981b3",
+    "source_sha256": "99eb77da1ba4981fd487033449059ed4af40d155f5f5369a5ce97408c31ef24e",
+    "reason": "GapOrSums older alias outside pruned graph; replace input with exact Statement.disjunction_of_eventually_not_bad output type"
+  },
+  "EHReflect.K91FocusLocalEvenEvent": {
+    "original_sha256": "e6d7922fcd9158b31ecfaca8576b47de58795eeca6df10ea58062a33ec6fafd8",
+    "source_sha256": "542e878235cec46e04e3610f332ea75d391b1f78cafdac4a695692c6efffaf3e",
+    "reason": "Explicit ring equality and divide original certified Cauchy square bound by positive 4; statement and imports unchanged"
+  },
+  "EHReflect.K91LocalContradiction": {
+    "original_sha256": "150ce5f460ae0c4de6dc56dcb71ce5c72cc930ca8b39cb0ce0f3dcb5229d19c8",
+    "source_sha256": "8618922f15e871256bff4d6ac144ae031343cdc81135f620552d74668e3bd38a",
+    "reason": "Restore genuine local gate pointwise equalities from staged LocalEq reconstruction: explicit broad exponential identity, independent Odd/decide cases rather than dependent-if rewrite; rewrite row gates via function equality. Same statement and imports."
+  },
+  "EHReflect.MaskHybridInputs91": {
+    "original_sha256": "3774b735d4f269f0b840a2c76428e3042b39f3171270e445b9df5f8177bda1f9",
+    "source_sha256": "4c3548d72eda12827c1ea9a8fc978d77be19fd34f5e55a58b54dd4d58fd5028b",
+    "reason": "Explicit Pi.add_apply before ring in binomial weight integrability identity; no statement/import change."
+  },
+  "EHReflect.MaskH4Point91": {
+    "original_sha256": "ef4ddfe68cf1c87f469fa65f6b2ec55bb63f6c1c1b94131b5227005f1700e99c",
+    "source_sha256": "f04cda504cdc90cacf03f421f213ff2776783b8209d3ce428c5565696edc4510",
+    "reason": "Q_exp already unfolds ExpP; remove redundant unfold; original theorem and imports unchanged."
+  },
+  "EHReflect.H4Pending91": {
+    "original_sha256": "2a126b18f0a03fd45f54c3b6acc4eb63a390dd5b16bfd0a84a3f95ac55964a25",
+    "source_sha256": "326be2f9c8a7f7d881d0d64516e260bc90f009db5b351ba6b61e4389ee8887ed",
+    "reason": "Explicit range hypotheses, natural casts, induction function argument and marked rank for reconstructed pending handoff; statements and imports unchanged."
+  },
+  "EHReflect.MaskBigAtoms91": {
+    "original_sha256": "5f55a5cb21774f7be669f94f0dd991ef2dd8e7823c3eb6bd6ce1a631a3244100",
+    "source_sha256": "60e74109fb8ced720e9b1061ffe0022d323ae5b7d53282183513761984bab35d",
+    "reason": "Explicit Ioi membership for indicator rewriting, and field_simp sequencing; unchanged statements and imports."
+  },
+  "EHReflect.MaskDecoratedBridge91": {
+    "original_sha256": "97673a97af2883cd30136bdc782e7570610c3db443ba85276848eb76c30cb1a5",
+    "source_sha256": "0cedcaa857a5f1b56758542e9a0ab886e69d52a74dcd65902b2d0025c054ab5a",
+    "reason": "Explicit n+1 rank for markedProd measurability; unchanged statement/imports."
+  },
+  "EHReflect.MaskDecoratedCap91": {
+    "original_sha256": "97969454d0d7d1a4f3881ca6334a8ffc51e293d5318b68015a6911836ad002a7",
+    "source_sha256": "8b6f9a9d1d6e57668f58d4958ab8e21da7b63f3cec97633f42a0174158c3e7e3",
+    "reason": "Restore greatest_perm proof locally from already-verified OrderedColumn to avoid changing graph; exact negative exponent algebra and explicit decorated_atom rewrite; unchanged statements/imports."
+  },
+  "EHReflect.MaskDecoratedBase91": {
+    "original_sha256": "c607895de8a55250dfbe56589b91a10f0fc91ee77c6088ef2ef7ebac51f478c1",
+    "source_sha256": "8d1bdf3bad766cd4011128f5f71a6769e10515549327402999ed52d8ea530ee1",
+    "reason": "Explicit whitespace and qualified renewal cap, local proof of greatest nonnegative (same source lemma as OrderedColumn), tactic sequencing; unchanged mathematical statements/imports."
+  },
+  "EHReflect.MaskW4Cap91": {
+    "original_sha256": "49cf9faeb054980b9d0d63cf686f4be00ed0017118d9856f5640552a2d11e586",
+    "source_sha256": "6e2ef99b0ab54e6e4ba557de8d1f04a0626442ca782c6c464bdf89d8c80308fe",
+    "reason": "Sum five positive weighted inequalities explicitly, then ring for exact 480 and 30; unchanged statements/imports."
+  },
+  "EHReflect.MaskMixedEnvelope91": {
+    "original_sha256": "972171bc89bfc2bbd70a527cb9b4cdb3de7ab0e1ac1560b8fd8cd05e4fc339c1",
+    "source_sha256": "6370632719e566d075e4a24c9fe0842fd9d01512921655836a1253c830fdfb15",
+    "reason": "Use zero_mul, explicit nonnegative envelope summands, and identification of wordSum id with List.sum; unchanged statements/imports."
+  },
+  "EHReflect.MaskMixedPoint91": {
+    "original_sha256": "672fbc1c5031439500158bed4dd568c496b1423c817aca6546953445b08e8123",
+    "source_sha256": "7d38c2c316e4ac270d02222b9503783768d85b172df8bf24bff8c279e28cd260",
+    "reason": "Disambiguate archived syntax/namespace, explicit test function equality and range facts, local greatest_perm proof, dependent-if case split; unchanged mathematical statements/imports."
+  },
+  "EHReflect.MaskMixedSmallRows91": {
+    "original_sha256": "45691af53f064d45bc1836cb82f6a886efbfbeea8ad199ac616222640bf9eb86",
+    "source_sha256": "de72a2d980fccfd5da8776fffe29091399fbeb52d42d2505a49233fb2204b14a",
+    "reason": "Explicit True tag reduction and independent all-small conditional cases, rather than dependent-if rewriting; exact Hscaled definition; unchanged statements/imports."
+  },
+  "EHReflect.MaskMixedTotals91": {
+    "original_sha256": "30bb6c8fd6311c71ffe1f64804d4a9d8a58ce0a65f5ebf387d56d38bff5725b8",
+    "source_sha256": "d01f913a453ec9010f6403dff8a47bf23ee808c06910c25f64fecebac407c673",
+    "reason": "Use verified polynomial list-sum STest pattern from MaskMixedEnvelope91 and exact ring equality before adding nonnegative envelope term; unchanged statements/imports."
+  },
+  "EHReflect.MaskFrozenRef91": {
+    "original_sha256": "2fe0f2646e106d9429d93220d72bd6eaf865d01de6cb8da446104e26e6765f7f",
+    "source_sha256": "5ef53bf8429585d88efc42a3f06050556ddaa95110697af78ba2054617f07075",
+    "reason": "Explicit namespace of existing continuous_STest lemma; exact original cap and imports unchanged."
+  },
+  "EHReflect.K91GlobalFromRef": {
+    "original_sha256": "9076b63401908a34511cad0c7b8a1f8c7fc8508846c320e0c0616377bddb7c6c",
+    "source_sha256": "2d6a4f22c4b9d1e802f63d8636a7c359fcc998b2d4252e937656382ed1d491eb",
+    "reason": "Open StandardProblem namespace to resolve actual ThetaAt/PsiAt declarations, no mathematical statement/import change."
+  },
+  "EHReflect.K91Theorem": {
+    "original_sha256": "44b99cbbe1fbe6968da1d905b50718c40fd58de75e5d579bda5aecef2981436b",
+    "source_sha256": "f037aded9c0ba73f79907c6549b0dc02d06125a4d6a3c5b43d14b02f9287c1e8",
+    "reason": "Open StandardProblem namespace to resolve actual ThetaAt/PsiAt definitions in final wrapper; exact statement and imports unchanged."
+  }
+}

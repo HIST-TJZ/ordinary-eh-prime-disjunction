@@ -1,0 +1,77 @@
+EHReflect.Arithmetic.Frozen91.eventual_not_bad91 closure = 60207, axioms = #[propext, Quot.sound, Classical.choice]
+Project modules = 1300, unique safe declarations = 17174, excluded compiler roots = 98457
+EHReflect.Arithmetic.Frozen91.fixed_gap2_91 closure = 60501, project ancestors including theorem = 9759
+Total closure = 68996, axioms = #[propext, Quot.sound, Classical.choice]
+Destination = empty trust-zero kernel environment
+Rechecking 68996 declarations
+KERNELED INSERTIONS 1000: IsTrans
+KERNELED INSERTIONS 2000: Eq.comm
+KERNELED INSERTIONS 3000: List.Sublist.append
+KERNELED INSERTIONS 4000: List.nodup_iff_sublist
+KERNELED INSERTIONS 5000: Set.not_nonempty_empty
+KERNELED INSERTIONS 6000: instIsTransLt
+KERNELED INSERTIONS 7000: Rat.zero_ne_one._proof_16
+KERNELED INSERTIONS 8000: Nat.lt_mul_div_succ
+KERNELED INSERTIONS 9000: ConditionallyCompleteLinearOrder.toOrd
+KERNELED INSERTIONS 10000: Homeomorph.instEquivLike._proof_2
+KERNELED INSERTIONS 11000: _private.Mathlib.Data.Set.Pairwise.Basic.0._proof_2
+KERNELED INSERTIONS 12000: instUniformSpaceProd
+KERNELED INSERTIONS 13000: MulEquivClass.instMulHomClass
+KERNELED INSERTIONS 14000: Filter.tendsto_atTop._proof_2
+KERNELED INSERTIONS 15000: AddCon.addMonoid._proof_79
+KERNELED INSERTIONS 16000: Mathlib.Tactic.PushNeg.ne_empty_eq_nonempty
+KERNELED INSERTIONS 17000: closure_inter_subset_inter_closure
+KERNELED INSERTIONS 18000: Fin.exists_castSucc_eq
+KERNELED INSERTIONS 19000: Init.Data.List.Lemmas._auxLemma.2
+KERNELED INSERTIONS 20000: FilterBasis.hasBasis
+KERNELED INSERTIONS 21000: LinearMap.disjoint_ker'
+KERNELED INSERTIONS 22000: List.Vector.toList_cons
+KERNELED INSERTIONS 23000: SetCoe.ext
+KERNELED INSERTIONS 24000: NonUnitalSubsemiringClass.toNonUnitalSemiring._proof_15
+KERNELED INSERTIONS 25000: SetLike.le_def
+KERNELED INSERTIONS 26000: Lattice.copy._proof_9
+KERNELED INSERTIONS 27000: Pi.normedSpace
+KERNELED INSERTIONS 28000: MeasureTheory.Measure.sInf_caratheodory
+KERNELED INSERTIONS 29000: MeasureTheory.Measure.AbsolutelyContinuous.ae_eq
+KERNELED INSERTIONS 30000: Module.End.instSemiring._proof_16
+KERNELED INSERTIONS 31000: MultilinearMap.currySum._proof_34
+KERNELED INSERTIONS 32000: TotallyBounded.isVonNBounded
+KERNELED INSERTIONS 33000: _private.Mathlib.Data.Finset.Insert.0._proof_9
+KERNELED INSERTIONS 34000: Function.apply_eq_of_range_eq_singleton._proof_23
+KERNELED INSERTIONS 35000: Urysohns.CU.hP
+KERNELED INSERTIONS 36000: lowerSemicontinuous_const
+KERNELED INSERTIONS 37000: _private.Mathlib.MeasureTheory.Function.LpSeminorm.Basic.0._proof_4
+KERNELED INSERTIONS 38000: EHReflect.Resolution.Tower.down2
+KERNELED INSERTIONS 39000: EHReflect.Arithmetic.Mode.Location.level_size
+KERNELED INSERTIONS 40000: EHReflect.Four.width._proof_3
+KERNELED INSERTIONS 41000: mem_permsOfList_of_mem._proof_2
+KERNELED INSERTIONS 42000: Multiset.card_disjSum
+KERNELED INSERTIONS 43000: EHReflect.Limit.compact_box._proof_3
+KERNELED INSERTIONS 44000: EHReflect.Fractional.symbol.eq_1
+KERNELED INSERTIONS 45000: SubfieldClass.nnratCast_mem
+KERNELED INSERTIONS 46000: EHReflect.Resolution.ABudget.Interval.checkQ9
+KERNELED INSERTIONS 47000: EHReflect.Resolution.ABudget.Interval.boundedLow38._proof_7
+KERNELED INSERTIONS 48000: ShrinkingLemma.PartialRefinement.instPartialOrder._proof_4
+KERNELED INSERTIONS 49000: Complex.exp_im
+KERNELED INSERTIONS 50000: _private.Mathlib.Algebra.Ring.Commute.0._proof_7
+KERNELED INSERTIONS 51000: LinearMap.llcomp._proof_26
+KERNELED INSERTIONS 52000: Basis.orientation_unitsSMul
+KERNELED INSERTIONS 53000: Set.mem_range_indicator
+KERNELED INSERTIONS 54000: VitaliFamily.tendsto_filterAt_iff._proof_6
+KERNELED INSERTIONS 55000: EHReflect.Resolution.K91.epA40_3
+KERNELED INSERTIONS 56000: EHReflect.Four.firstK._proof_4
+KERNELED INSERTIONS 57000: EHReflect.Limit.clip_of_pos
+KERNELED INSERTIONS 58000: EHReflect.Resolution.Beta.fineScale
+KERNELED INSERTIONS 59000: EHReflect.Arithmetic.Mask91.back_coord
+KERNELED INSERTIONS 60000: EHReflect.K91Mixed.C1large91
+KERNELED INSERTIONS 61000: EHReflect.K91Mixed.p1_L2
+KERNELED INSERTIONS 62000: EHReflect.Arithmetic.DirectMark224.rate.eq_1
+KERNELED INSERTIONS 63000: EHReflect.symRef191._proof_3
+KERNELED INSERTIONS 64000: EHReflect.Resolution.Tower.boxOf._proof_7
+KERNELED INSERTIONS 65000: EHReflect.Arithmetic.Frozen91.fine_slab_moment91
+KERNELED INSERTIONS 66000: EHReflect.Arithmetic.Test224.coeff.eq_1
+KERNELED INSERTIONS 67000: EHReflect.Arithmetic.Mode.reverse.inj
+Total constants in rebuilt kernel = 69629
+Rechecked EHReflect.Arithmetic.Frozen91.eventual_not_bad91 axioms = #[propext, Quot.sound, Classical.choice]
+Rechecked EHReflect.Arithmetic.Frozen91.fixed_gap2_91 axioms = #[propext, Quot.sound, Classical.choice]
+REPLAY PASS

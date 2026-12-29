@@ -1,0 +1,61 @@
+def EHReflect.thetaAP : ℕ → ℕ → ℕ → ℝ :=
+fun X q a => ∑ p ∈ Finset.range (X + 1), if Nat.Prime p ∧ p % q = a then Real.log ↑p else 0
+def EHReflect.err : ℕ → ℕ → ℕ → ℝ :=
+fun X q a => if a.Coprime q then |thetaAP X q a - ↑X / ↑q.totient| else 0
+def EHReflect.maxErr : ℕ → ℕ → ℝ :=
+fun X q => (Finset.range (q + 1)).sup' ⋯ fun a => if a < q then err X q a else 0
+def EHReflect.moduli : ℕ → ℕ → Finset ℕ :=
+fun X k => {q ∈ Finset.Icc 1 X | q ^ k ≤ X ^ (k - 1)}
+def EHReflect.EHAt : ℕ → Prop :=
+fun k => ∀ (D : ℕ), ∃ C, 0 < C ∧ ∀ᶠ (X : ℕ) in atTop, (∑ q ∈ moduli X k, maxErr X q) * Real.log ↑X ^ D ≤ C * ↑X
+def EHReflect.OrdinaryEH : Prop :=
+∀ (k : ℕ), 2 ≤ k → EHAt k
+def StandardProblem.ThetaAt : ℝ → Prop :=
+fun θ =>
+  ∀ (A : ℕ),
+    ∃ C,
+      0 < C ∧
+        ∃ X₀,
+          ∀ (X : ℕ),
+            X₀ ≤ X →
+              (∑ q ∈ {q ∈ Finset.Icc 1 X | ↑q ≤ ↑X ^ θ},
+                  (Finset.range (q + 1)).sup' ⋯ fun a =>
+                    if a < q then
+                      if a.Coprime q then
+                        |(∑ p ∈ Finset.range (X + 1), if Nat.Prime p ∧ p % q = a then Real.log ↑p else 0) -
+                            ↑X / ↑q.totient|
+                      else 0
+                    else 0) ≤
+                C * ↑X / Real.log ↑X ^ A
+def StandardProblem.PsiAt : ℝ → Prop :=
+fun θ =>
+  ∀ (A : ℕ),
+    ∃ C,
+      0 < C ∧
+        ∃ X₀,
+          ∀ (X : ℕ),
+            X₀ ≤ X →
+              (∑ q ∈ {q ∈ Finset.Icc 1 X | ↑q ≤ ↑X ^ θ},
+                  (Finset.range (q + 1)).sup' ⋯ fun a =>
+                    if a < q then
+                      if a.Coprime q then
+                        |(∑ p ∈ Finset.range (X + 1), if p % q = a then ArithmeticFunction.vonMangoldt p else 0) -
+                            ↑X / ↑q.totient|
+                      else 0
+                    else 0) ≤
+                C * ↑X / Real.log ↑X ^ A
+def EHReflect.GapTwo : Prop :=
+∀ (X : ℕ), ∃ p, X ≤ p ∧ Nat.Prime p ∧ Nat.Prime (p + 2)
+def EHReflect.Goldbach : ℕ → Prop :=
+fun X => ∃ p q, Nat.Prime p ∧ Nat.Prime q ∧ p + q = X
+def StandardProblem.BothSides : Prop :=
+∃ M, ∀ N ≥ M, 6 ∣ N → (Goldbach (N - 2) ∨ Goldbach N) ∧ (Goldbach N ∨ Goldbach (N + 2))
+def StandardProblem.AllEvenNear : Prop :=
+∃ M, ∀ N ≥ M, 2 ∣ N → ∃ G, Goldbach G ∧ G ≤ N + 2 ∧ N ≤ G + 2
+theorem EHReflect.Arithmetic.Frozen91.eventual_not_bad91 : EHAt (2 ^ 91) → ∀ᶠ (N : ℕ) in atTop, ¬Bad N :=
+fun he => Arithmetic.Frozen91.eventual_not_bad_from_ref91 he MaskFourier91.frozen_reference_cap
+theorem EHReflect.Arithmetic.Frozen91.fixed_gap2_91 : ∀ {θ : ℝ},
+  1 - 1 / ↑(2 ^ 91) ≤ θ → θ < 1 → ThetaAt θ ∨ PsiAt θ → GapTwo ∨ BothSides ∧ AllEvenNear :=
+fun {θ} hl hu h => Arithmetic.Frozen91.fixed_gap2_from_ref91 MaskFourier91.frozen_reference_cap hl hu h
+'EHReflect.Arithmetic.Frozen91.eventual_not_bad91' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EHReflect.Arithmetic.Frozen91.fixed_gap2_91' depends on axioms: [propext, Classical.choice, Quot.sound]

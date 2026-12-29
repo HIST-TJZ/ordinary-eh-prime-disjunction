@@ -1,0 +1,77 @@
+{
+  "lean_version": "Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)",
+  "lake_version": "Lake version 5.0.0-6caaee8 (Lean version 4.19.0)",
+  "lean_binary_sha256": "92c3d35b5bfaa5e0fea413a775d504cf46cd95e1345df61c2274f76779e7e023",
+  "lake_binary_sha256": "5111aee5c9434ab05d4265606475ef22e8bda69aaf3a0657b61a7eec6e550bed",
+  "official_release_asset_bytes": 343842845,
+  "official_release_asset_sha256": "6fe3ce97a58f44e2b3567d455b994eacec5bfe9ae7774f2a573444480ba813fe",
+  "official_release_api_digest": null,
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "mathlib_clean": true,
+  "lake_manifest_sha256": "5c6421b650bc87a2427a892a39e5522dc44543ca4ac1bd6e9f08d536c044a752",
+  "packages": [
+    {
+      "name": "plausible",
+      "revision": "77e08eddc486491d7b9e470926b3dbe50319451a",
+      "url": "https://github.com/leanprover-community/plausible",
+      "clean": true,
+      "object_root_exists": true
+    },
+    {
+      "name": "LeanSearchClient",
+      "revision": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "clean": true,
+      "object_root_exists": true
+    },
+    {
+      "name": "importGraph",
+      "revision": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "clean": true,
+      "object_root_exists": true
+    },
+    {
+      "name": "proofwidgets",
+      "revision": "c4919189477c3221e6a204008998b0d724f49904",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "clean": true,
+      "object_root_exists": true
+    },
+    {
+      "name": "aesop",
+      "revision": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+      "url": "https://github.com/leanprover-community/aesop",
+      "clean": true,
+      "object_root_exists": true
+    },
+    {
+      "name": "Qq",
+      "revision": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+      "url": "https://github.com/leanprover-community/quote4",
+      "clean": true,
+      "object_root_exists": true
+    },
+    {
+      "name": "batteries",
+      "revision": "f5d04a9c4973d401c8c92500711518f7c656f034",
+      "url": "https://github.com/leanprover-community/batteries",
+      "clean": true,
+      "object_root_exists": true
+    },
+    {
+      "name": "Cli",
+      "revision": "02dbd02bc00ec4916e99b04b2245b30200e200d0",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "clean": true,
+      "object_root_exists": false
+    }
+  ],
+  "external_olean_count": 6646,
+  "external_olean_bytes": 4385203288,
+  "external_object_manifest_sha256": "fc996bb9c026325bd508cf8594837d5a5c369b3dcfe8ae0720f79e03b255916a",
+  "candidate_external_imports_count": 88,
+  "missing_external_imports": [],
+  "cache_log_sha256": "fd1169df944595daef189e29d2e495b00b82623331a7ca8c15349790826942af",
+  "provenance": "official release download and pinned official Mathlib cache; no old K91 objects reused"
+}

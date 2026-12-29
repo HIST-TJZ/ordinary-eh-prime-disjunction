@@ -28,9 +28,25 @@ This is a global inclusive disjunction, not a proof of either branch separately,
 
 * [Statement, proof reduction, and references / 条件、推导与原文](twisted-dual-conditional/README.md)
 
+## 最强已独立核验的固定层级 / Strongest independently verified fixed-level ordinary EH: K = 91
+
+**Fully Lean-kernel checked and independently replayed (2026-12-29).** Under ordinary EH at a single fixed exponent `1 - 2^(-91) <= theta < 1` (log-prime or von Mangoldt formulation), the theorem `EHReflect.Arithmetic.Frozen91.fixed_gap2_91` gives:
+
+- Infinitely many prime pairs with gap exactly 2; **or**
+- For every sufficiently large multiple of six, both `G(N-2) or G(N)` and `G(N) or G(N+2)` hold; and every sufficiently large even integer is within distance 2 of a true Goldbach number.
+
+This is an inclusive global disjunction, not a proof of either branch individually, exact Goldbach for all even integers, or an unconditional result. No GEH, GRH, or separate analytic reference bound is assumed.
+
+在单一普通 EH 指数达到 `1 - 2^(-91) <= theta < 1` 时，严格成立上述至少一支；六的倍数才具有双侧结论，所有充分大偶数的结论仍然是距离不超过 2 的近似哥德巴赫。
+
+- [Verified theorem, complete source and reproduction instructions](twin-explicit-k91/README.md)
+- [Portable source and verification ZIP](EH-twin-K91-verified.zip)
+- 1,300 project modules, 68,996 declarations replayed into an empty trust-zero Lean kernel; 60,501 declarations in the final theorem's direct/transitive closure, separate dependency graph audit PASS; standard three axioms only.
+- SHA-256 of public ZIP: `c9c96520cce148924b857b9908680de670bb344dfa267465b51a0733a5582b85`.
+
 ## Latest research candidate: K = 8 (exact finite ledger and local Lean replay; not a completed proof)
 
-This timestamped candidate targets the same inclusive gap-2 / nearby-Goldbach disjunction under ordinary EH at fixed 255/256 <= theta < 1. The finite ledger has cost ratio 0.96109761012 and strict directed rational margin 0.018598924235; 36 global and 512 local checks passed. A local ordinary-EH residue-sieve-square transport theorem was independently replayed (18 modules, 249 theorem roots, 37,800 dependencies in an empty trust-zero kernel; standard axioms only). **The full analytic transfer and complete K8 Lean proof are not established. The strongest independently verified fixed-level theorem remains K497.**
+This timestamped candidate targets the same inclusive gap-2 / nearby-Goldbach disjunction under ordinary EH at fixed 255/256 <= theta < 1. The finite ledger has cost ratio 0.96109761012 and strict directed rational margin 0.018598924235; 36 global and 512 local checks passed. A local ordinary-EH residue-sieve-square transport theorem was independently replayed (18 modules, 249 theorem roots, 37,800 dependencies in an empty trust-zero kernel; standard axioms only). **The full analytic transfer and complete K8 Lean proof are not established. The strongest independently verified fixed-level theorem is K91 above.**
 
 - [K8 scope, finite certificate and open obligations](drafts/k8/README.md)
 - [Frozen source and independent local Lean replay archive](drafts/k8/K8-G270-research-and-local-Lean.zip)
@@ -52,11 +68,12 @@ This timestamped research candidate targets the same gap-2 / nearby-Goldbach dis
 
 ## Earlier research candidate: K = 32 (exact finite ledger; not a completed Lean proof)
 
-This timestamped draft targets the same gap-2 / nearby-Goldbach disjunction under ordinary EH at a fixed exponent `1 - 2^(-32) <= theta < 1`. The recorded exact rational budget ratio is 0.7556234246585207 < 1, with positive margin 0.2443765753414793 and 64 recorded guards satisfied. The analytic transfer and complete independent kernel replay are **not finished**. The strongest independently verified fixed-level theorem is still K = 497 below.
+This timestamped draft targets the same gap-2 / nearby-Goldbach disjunction under ordinary EH at a fixed exponent `1 - 2^(-32) <= theta < 1`. The recorded exact rational budget ratio is 0.7556234246585207 < 1, with positive margin 0.2443765753414793 and 64 recorded guards satisfied. The analytic transfer and complete independent kernel replay are **not finished**. The strongest independently verified fixed-level theorem is K = 91 above.
 
 - [K32 candidate, exact numerical ledger, reproducibility and limitations](drafts/k32/README.md)
 - [Finite arithmetic verification script](drafts/k32/verify_ledger.py)
-\r\n## Strongest independently verified fixed-level ordinary EH: K = 497
+
+## Earlier independently verified fixed-level ordinary EH: K = 497
 
 The gap-2 result is independently kernel-replayed under the single ordinary EH condition `1 - 2^(-497) <= theta < 1` (log-prime or von Mangoldt). The inclusive alternatives are the same as above: infinitely many exact gap-2 prime pairs, or both two-sided alternatives for all sufficiently large multiples of 6 plus distance-at-most-2 near-Goldbach for all sufficiently large even integers. The theorem does not establish both branches or unconditional results.
 
