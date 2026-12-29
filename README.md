@@ -20,7 +20,14 @@ This is a global inclusive disjunction, not a proof of either branch separately,
 - [双侧完整核验压缩包 / Two-sided verification archive](EH-TwinOrBothSides-verified-source.zip)
 - 324 modules, 46145 declarations independently replayed in an empty trust-zero kernel, dependency graph audited, standard axioms only.
 
-## Latest research candidate: K = 9 (exact finite ledger; not a completed Lean proof)
+## Latest research candidate: K = 8 (exact finite ledger and local Lean replay; not a completed proof)
+
+This timestamped candidate targets the same inclusive gap-2 / nearby-Goldbach disjunction under ordinary EH at fixed 255/256 <= theta < 1. The finite ledger has cost ratio 0.96109761012 and strict directed rational margin 0.018598924235; 36 global and 512 local checks passed. A local ordinary-EH residue-sieve-square transport theorem was independently replayed (18 modules, 249 theorem roots, 37,800 dependencies in an empty trust-zero kernel; standard axioms only). **The full analytic transfer and complete K8 Lean proof are not established. The strongest independently verified fixed-level theorem remains K497.**
+
+- [K8 scope, finite certificate and open obligations](drafts/k8/README.md)
+- [Frozen source and independent local Lean replay archive](drafts/k8/K8-G270-research-and-local-Lean.zip)
+
+## Earlier research candidate: K = 9 (exact finite ledger; not a completed Lean proof)
 
 This timestamped research candidate targets the same gap-2 / nearby-Goldbach inclusive disjunction under ordinary EH at fixed `511/512 <= theta < 1`. The outer cost ratio is 0.9194347418937768 with positive margin 0.08056525810622318; local expense 2.5188406514442248 is strictly below 2.8886901184618092. All 73 finite guards and six evidence hashes passed; seven JSON outputs were independently clean-replayed. One local algebraic Lean theorem was independently kernel-replayed. The actual analytic transfer and complete Lean verification of the EH implication are **not finished**. This is not an unconditional result or a proof of either branch individually.
 
